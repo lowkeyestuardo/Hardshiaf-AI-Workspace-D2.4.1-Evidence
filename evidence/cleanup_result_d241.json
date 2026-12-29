@@ -1,0 +1,331 @@
+{
+  "phase": "D2.4.1 controlled disk cleanup - result",
+  "finished_utc": "2026-12-29T21:45:59.843942+00:00",
+  "allowlist": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\cleanup\\cleanup_allowlist_d241.json",
+  "deletion_log": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\cleanup\\deletion_log_d241.jsonl",
+  "initial_workspace": {
+    "files": 51579,
+    "bytes": 4902010226,
+    "MiB": 4674.92,
+    "GB": 4.5654
+  },
+  "final_workspace": {
+    "files": 51242,
+    "bytes": 4644824694,
+    "MiB": 4429.65,
+    "GB": 4.3258
+  },
+  "recovered_workspace": {
+    "bytes": 257185532,
+    "MiB": 245.27,
+    "GB": 0.2395,
+    "files_delta": 337
+  },
+  "initial_temp_d241": {
+    "files": 186,
+    "bytes": 58859334,
+    "MiB": 56.13
+  },
+  "final_temp_d241": {
+    "files": 1,
+    "bytes": 8434,
+    "MiB": 0.01
+  },
+  "recovered_temp": {
+    "bytes": 58850900,
+    "MiB": 56.12,
+    "files_delta": 185
+  },
+  "total_deleted_by_log": {
+    "files": 526,
+    "bytes": 316262218,
+    "MiB": 301.61,
+    "GB": 0.2945,
+    "dirs_removed": 62
+  },
+  "total_recovered_workspace_plus_temp": {
+    "bytes": 316036432,
+    "MiB": 301.4,
+    "GB": 0.2943
+  },
+  "protected_d240_after": {
+    "ok": true,
+    "checked": 796,
+    "expected": 796,
+    "bytes": 654445510,
+    "bad": []
+  },
+  "externals_after": {
+    "ok": true,
+    "ok_all_except_known_profile": true,
+    "bad": [],
+    "known_profile_deviations": [
+      {
+        "key": "profile:mind.sqlite3",
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\HardshiafAIWorkspace\\mind.sqlite3",
+        "expected_sha256": "9fd8892af225f8d514104bf6857436682f15b33005b0018ad1f0e2b0f0b2f5a1",
+        "actual_sha256": "bc802c6da538b2ee3f6f259937cbba60272a24dbee5c0b4372c46b5e514a58bf",
+        "bytes": 172032,
+        "mtime_local": "2026-12-29T14:51:06",
+        "note": "El perfil real fue reescrito a las 14:51 (hora local) durante el desarrollo, antes de esta limpieza; el contenido se auditó y no contiene datos QA; la limpieza no lo modificó."
+      },
+      {
+        "key": "profile:settings.json",
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\HardshiafAIWorkspace\\settings.json",
+        "expected_sha256": "fc511725c0102602ffdfbc23754527a0eff4518fab5cb1863e6c2f0b01329296",
+        "actual_sha256": "eebfa568c630f97a66128a727a6e938903e38e5c01d18cc3766ebaaf1fae8846",
+        "bytes": 3471,
+        "mtime_local": "2026-12-29T14:51:06",
+        "note": "El perfil real fue reescrito a las 14:51 (hora local) durante el desarrollo, antes de esta limpieza; el contenido se auditó y no contiene datos QA; la limpieza no lo modificó."
+      }
+    ]
+  },
+  "preconditions": {
+    "B1": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\build_d240\\Hardshiaf.spec",
+    "B1_ok": true,
+    "B3": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\build_d241\\Hardshiaf.spec",
+    "B3_ok": true,
+    "B5": {
+      "curated_hits": 68,
+      "capture_script_present": true,
+      "ok": true
+    }
+  },
+  "groups": [
+    {
+      "id": "A1_d240_pycache",
+      "category": "A",
+      "description": "__pycache__/*.pyc en código D2.4.0 (fuente .py protegida intacta)",
+      "precondition_ok": true,
+      "precondition_reason": "",
+      "planned_files": 54,
+      "planned_bytes": 1538106,
+      "deleted_files": 54,
+      "deleted_bytes": 1538106,
+      "removed_dirs": 6,
+      "errors": [],
+      "error_count": 0,
+      "dir_errors": [],
+      "protected_ok_after": true,
+      "protected_checked": 796
+    },
+    {
+      "id": "A2_d240_qa_profiles",
+      "category": "A",
+      "description": "Perfiles QA temporales de rendimiento/verificación D2.4.0",
+      "precondition_ok": true,
+      "precondition_reason": "",
+      "planned_files": 6,
+      "planned_bytes": 544419,
+      "deleted_files": 6,
+      "deleted_bytes": 544419,
+      "removed_dirs": 10,
+      "errors": [],
+      "error_count": 0,
+      "dir_errors": [],
+      "protected_ok_after": true,
+      "protected_checked": 796
+    },
+    {
+      "id": "A3_d241_pycache",
+      "category": "A",
+      "description": "__pycache__/*.pyc y .pytest_cache de D2.4.1 y caché pytest de la raíz",
+      "precondition_ok": true,
+      "precondition_reason": "",
+      "planned_files": 75,
+      "planned_bytes": 3132225,
+      "deleted_files": 75,
+      "deleted_bytes": 3132225,
+      "removed_dirs": 7,
+      "errors": [],
+      "error_count": 0,
+      "dir_errors": [
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\.pytest_cache",
+          "error": "[WinError 145] El directorio no está vacío: 'C:\\\\Users\\\\Administrator\\\\Desktop\\\\Hardshiaf Workspace\\\\.pytest_cache'"
+        }
+      ],
+      "protected_ok_after": true,
+      "protected_checked": 796
+    },
+    {
+      "id": "A4_d241_qa_profiles",
+      "category": "A",
+      "description": "Perfiles QA temporales aislados de D2.4.1 (rendimiento y verificación real/GUI)",
+      "precondition_ok": true,
+      "precondition_reason": "",
+      "planned_files": 8,
+      "planned_bytes": 721886,
+      "deleted_files": 8,
+      "deleted_bytes": 721886,
+      "removed_dirs": 14,
+      "errors": [],
+      "error_count": 0,
+      "dir_errors": [],
+      "protected_ok_after": true,
+      "protected_checked": 796
+    },
+    {
+      "id": "A5_temp_d241",
+      "category": "A",
+      "description": "Artefactos temporales propios d241_* en %TEMP%\\opencode (copia portable de verificación, logs y volcados)",
+      "precondition_ok": true,
+      "precondition_reason": "",
+      "planned_files": 185,
+      "planned_bytes": 58859334,
+      "deleted_files": 185,
+      "deleted_bytes": 58859334,
+      "removed_dirs": 12,
+      "errors": [],
+      "error_count": 0,
+      "dir_errors": [
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons",
+          "error": "[WinError 145] El directorio no está vacío: 'C:\\\\Users\\\\ADMINI~1\\\\AppData\\\\Local\\\\Temp\\\\opencode\\\\d241_portable_verify\\\\Hardshiaf\\\\Resources\\\\icons'"
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources",
+          "error": "[WinError 145] El directorio no está vacío: 'C:\\\\Users\\\\ADMINI~1\\\\AppData\\\\Local\\\\Temp\\\\opencode\\\\d241_portable_verify\\\\Hardshiaf\\\\Resources'"
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf",
+          "error": "[WinError 145] El directorio no está vacío: 'C:\\\\Users\\\\ADMINI~1\\\\AppData\\\\Local\\\\Temp\\\\opencode\\\\d241_portable_verify\\\\Hardshiaf'"
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\home_a",
+          "error": "[WinError 145] El directorio no está vacío: 'C:\\\\Users\\\\ADMINI~1\\\\AppData\\\\Local\\\\Temp\\\\opencode\\\\d241_portable_verify\\\\home_a'"
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\home_b",
+          "error": "[WinError 145] El directorio no está vacío: 'C:\\\\Users\\\\ADMINI~1\\\\AppData\\\\Local\\\\Temp\\\\opencode\\\\d241_portable_verify\\\\home_b'"
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify",
+          "error": "[WinError 145] El directorio no está vacío: 'C:\\\\Users\\\\ADMINI~1\\\\AppData\\\\Local\\\\Temp\\\\opencode\\\\d241_portable_verify'"
+        }
+      ],
+      "protected_ok_after": true,
+      "protected_checked": 796,
+      "note": "La primera pasada rechazó 139 archivos anidados por comparar con nombres cortos 8.3; se corrigió la comprobación de alcance y se completó A5 en la misma sesión."
+    },
+    {
+      "id": "B1_d240_build_work",
+      "category": "B",
+      "description": "Intermedios PyInstaller D2.4.0 (build_d240/work); se conserva build_d240/Hardshiaf.spec",
+      "precondition_ok": true,
+      "precondition_reason": "",
+      "planned_files": 14,
+      "planned_bytes": 62081463,
+      "deleted_files": 14,
+      "deleted_bytes": 62081463,
+      "removed_dirs": 3,
+      "errors": [],
+      "error_count": 0,
+      "dir_errors": [],
+      "protected_ok_after": true,
+      "protected_checked": 796
+    },
+    {
+      "id": "B2_d240_dist_dup",
+      "category": "B",
+      "description": "Hardshiaf.exe intermedio de D2.4.0 en dist/ (duplicado exacto del exe final protegido en portable_dist)",
+      "precondition_ok": true,
+      "precondition_reason": "",
+      "planned_files": 1,
+      "planned_bytes": 56107066,
+      "deleted_files": 1,
+      "deleted_bytes": 56107066,
+      "removed_dirs": 0,
+      "errors": [],
+      "error_count": 0,
+      "dir_errors": [],
+      "protected_ok_after": true,
+      "protected_checked": 796
+    },
+    {
+      "id": "B3_d241_build_work",
+      "category": "B",
+      "description": "Intermedios PyInstaller D2.4.1 (build_d241/work); se conserva build_d241/Hardshiaf.spec",
+      "precondition_ok": true,
+      "precondition_reason": "",
+      "planned_files": 14,
+      "planned_bytes": 62082022,
+      "deleted_files": 14,
+      "deleted_bytes": 62082022,
+      "removed_dirs": 3,
+      "errors": [],
+      "error_count": 0,
+      "dir_errors": [],
+      "protected_ok_after": true,
+      "protected_checked": 796
+    },
+    {
+      "id": "B4_d241_dist_dup",
+      "category": "B",
+      "description": "Hardshiaf.exe intermedio de D2.4.1 en dist/ (duplicado exacto del exe final en portable_dist)",
+      "precondition_ok": true,
+      "precondition_reason": "",
+      "planned_files": 1,
+      "planned_bytes": 56107092,
+      "deleted_files": 1,
+      "deleted_bytes": 56107092,
+      "removed_dirs": 0,
+      "errors": [],
+      "error_count": 0,
+      "dir_errors": [],
+      "protected_ok_after": true,
+      "protected_checked": 796
+    },
+    {
+      "id": "B5_d240_gui_captures",
+      "category": "B",
+      "description": "Capturas GUI crudas D2.4.0 (162 PNG/JSON); evidencia curada idéntica permanece en D2_4_0_EVIDENCE y GIST_PUBLICATION y es regenerable con gui_e2e_capture_d240.py",
+      "precondition_ok": true,
+      "precondition_reason": "",
+      "planned_files": 168,
+      "planned_bytes": 15088605,
+      "deleted_files": 168,
+      "deleted_bytes": 15088605,
+      "removed_dirs": 7,
+      "errors": [],
+      "error_count": 0,
+      "dir_errors": [],
+      "protected_ok_after": true,
+      "protected_checked": 796
+    }
+  ],
+  "moved_or_rebuilt": "Nada movido; nada reconstruido. .venv de D2.4.0 conservado (cadena de herramientas activa), por lo que no fue necesario reconstruir venv.",
+  "kept_conditioned": [
+    {
+      "path": "D2_4_0_DEVELOPMENT/.venv",
+      "bytes": 762262857,
+      "reason": "Cadena de herramientas activa para pruebas/verificación posterior; reconstruir no aporta ahorro neto y requiere red."
+    },
+    {
+      "path": "D2_4_0_DEVELOPMENT/portable_dist",
+      "bytes": 115643267,
+      "reason": "Distribución final D2.4.0 protegida (exe original preservado)."
+    },
+    {
+      "path": "D2_4_1_DEVELOPMENT/portable_dist",
+      "bytes": 115643889,
+      "reason": "Distribución final D2.4.1 independiente."
+    },
+    {
+      "path": "D2_4_1_DEVELOPMENT/backup",
+      "bytes": 129855223,
+      "reason": "Backup de protección (categoría C, nunca auto-eliminar)."
+    },
+    {
+      "path": "D2_4_0_DEVELOPMENT/D2_4_0_EVIDENCE y D2_4_0_GIST_PUBLICATION",
+      "bytes": 33434704,
+      "reason": "Evidencia curada y publicación (protegidas)."
+    },
+    {
+      "path": "Entregas anteriores D2_3_1 y previas",
+      "bytes": 1924110446,
+      "reason": "Categoría C: nunca se tocan automáticamente."
+    }
+  ],
+  "finish_temp_utc": "2026-12-29T21:48:03.719257+00:00"
+}

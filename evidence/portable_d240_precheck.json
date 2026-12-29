@@ -1,0 +1,41 @@
+{
+  "generated_utc": "2026-12-29T20:24:20.314052+00:00",
+  "portable_dir": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\portable_dist\\Hardshiaf",
+  "portable_top_level": [
+    "Hardshiaf.exe",
+    "README.md",
+    "Resources"
+  ],
+  "top_level_ok": true,
+  "files": 131,
+  "bytes": 58024715,
+  "tree_sha256": "51f2f58ab00a03e0be174177fa19d7e7724195bab5987eacab87550a23754b56",
+  "exe_sha256": "b6f0d6985c8489ce8d89cdf2d4ce83927c16b36ee30f40bc481521351c9b9949",
+  "exe_bytes": 56107066,
+  "exe_expected_sha256": "b6f0d6985c8489ce8d89cdf2d4ce83927c16b36ee30f40bc481521351c9b9949",
+  "zip_sha256": "234b7233920f1f1af83af8b3a3b3816e60fac570fd0fdf560b30a905a1ddeb31",
+  "zip_bytes": 57614379,
+  "portable_manifest_file": "D2_4_0_VALIDATION/evidence/portable_manifest.json",
+  "portable_manifest_entries": 131,
+  "portable_manifest_matches_tree": true,
+  "diagnose_rc": 0,
+  "diagnose_frozen": true,
+  "diagnose_build": "D2.4.0",
+  "diagnose_workspace_root": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\portable_dist\\Hardshiaf",
+  "diagnose_app_home": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_phase1_diag\\home",
+  "diagnose_opencode_installed": true,
+  "diagnose_opencode_service": null,
+  "diagnose_opencode_connected": null,
+  "diagnose_ok": true,
+  "shortcut": {
+    "exists": true,
+    "target": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\portable_dist\\Hardshiaf\\Hardshiaf.exe",
+    "working": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\portable_dist\\Hardshiaf",
+    "icon": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\portable_dist\\Hardshiaf\\Hardshiaf.exe,0",
+    "description": "HARDSHIAF D2.4.0 - Workspace personal",
+    "size": 2449,
+    "sha256": "66538afe24c5be037f303edc0c85a13689773e723c31475e11cd68f7ef11c678"
+  },
+  "shortcut_ok": true,
+  "ok": true
+}

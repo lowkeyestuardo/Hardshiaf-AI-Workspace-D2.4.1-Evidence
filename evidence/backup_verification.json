@@ -1,0 +1,13 @@
+{
+  "generated_utc": "2026-12-29T20:24:21.423862+00:00",
+  "backup_path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\backup\\D2_4_0_protected_backup_before_D2_4_1.zip",
+  "backup_sha256": "1a80f36377117dde2723cc7454417df0ad0743ab1e0018c4824192b9a17d151a",
+  "backup_bytes": 129855223,
+  "entries_expected": 234,
+  "entries_verified": 379,
+  "bad_entries": [],
+  "zip_members": 380,
+  "reused_existing_backup": true,
+  "scope": "234 entradas del manifiesto D2.4.0 + portable_dist + auxiliares de publicación + manifiesto/protección",
+  "ok": true
+}

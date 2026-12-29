@@ -1,0 +1,2308 @@
+{
+  "generated_utc": "2026-12-29T21:44:48.111278+00:00",
+  "scope": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace",
+  "temp_root": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode",
+  "policy": "lista blanca exacta de archivos; borrado archivo por archivo; directorios auditados solo si quedan vacíos; sin wildcards en ejecución",
+  "groups": [
+    {
+      "id": "A1_d240_pycache",
+      "category": "A",
+      "description": "__pycache__/*.pyc en código D2.4.0 (fuente .py protegida intacta)",
+      "precondition": "",
+      "file_count": 54,
+      "bytes": 1538106,
+      "MiB": 1.467,
+      "files": [
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\mind\\__pycache__\\adaptive.cpython-312.pyc",
+          "bytes": 32526
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\mind\\__pycache__\\adaptive_service.cpython-312.pyc",
+          "bytes": 59789
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\mind\\__pycache__\\db.cpython-312.pyc",
+          "bytes": 18538
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\mind\\__pycache__\\security.cpython-312.pyc",
+          "bytes": 4539
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\mind\\__pycache__\\service.cpython-312.pyc",
+          "bytes": 116924
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\mind\\__pycache__\\__init__.cpython-312.pyc",
+          "bytes": 497
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\__pycache__\\backup.cpython-312.pyc",
+          "bytes": 6883
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\__pycache__\\bot_admin.cpython-312.pyc",
+          "bytes": 17865
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\__pycache__\\bot_control.cpython-312.pyc",
+          "bytes": 28338
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\__pycache__\\brand.cpython-312.pyc",
+          "bytes": 19170
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\__pycache__\\filesystem.cpython-312.pyc",
+          "bytes": 26196
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\__pycache__\\opencode_client.cpython-312.pyc",
+          "bytes": 25447
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\__pycache__\\opencode_detector.cpython-312.pyc",
+          "bytes": 11237
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\__pycache__\\opencode_service.cpython-312.pyc",
+          "bytes": 12021
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\__pycache__\\system_metrics.cpython-312.pyc",
+          "bytes": 3906
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\__pycache__\\terminal.cpython-312.pyc",
+          "bytes": 10812
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\__pycache__\\vps.cpython-312.pyc",
+          "bytes": 11573
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\__pycache__\\__init__.cpython-312.pyc",
+          "bytes": 317
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\bot_center.cpython-312.pyc",
+          "bytes": 41010
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\bot_config.cpython-312.pyc",
+          "bytes": 16192
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\bot_resources.cpython-312.pyc",
+          "bytes": 20253
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\discord_hub.cpython-312.pyc",
+          "bytes": 12367
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\explorer.cpython-312.pyc",
+          "bytes": 54518
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\inicio.cpython-312.pyc",
+          "bytes": 58122
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\logs.cpython-312.pyc",
+          "bytes": 19731
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\mind_home.cpython-312.pyc",
+          "bytes": 79714
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\moderation.cpython-312.pyc",
+          "bytes": 30060
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\opencode.cpython-312.pyc",
+          "bytes": 209206
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\personalization.cpython-312.pyc",
+          "bytes": 39150
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\projects.cpython-312.pyc",
+          "bytes": 14564
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\settings_hub.cpython-312.pyc",
+          "bytes": 41807
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\system.cpython-312.pyc",
+          "bytes": 32725
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\terminals.cpython-312.pyc",
+          "bytes": 24278
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\users.cpython-312.pyc",
+          "bytes": 21688
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\vps.cpython-312.pyc",
+          "bytes": 20216
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\workspace.cpython-312.pyc",
+          "bytes": 10136
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\__init__.cpython-312.pyc",
+          "bytes": 275
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\__pycache__\\animations.cpython-312.pyc",
+          "bytes": 4881
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\__pycache__\\diff_dialog.cpython-312.pyc",
+          "bytes": 26099
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\__pycache__\\editor.cpython-312.pyc",
+          "bytes": 21705
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\__pycache__\\icons.cpython-312.pyc",
+          "bytes": 9066
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\__pycache__\\main_window.cpython-312.pyc",
+          "bytes": 73366
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\__pycache__\\neural_view.cpython-312.pyc",
+          "bytes": 27200
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\__pycache__\\onboarding.cpython-312.pyc",
+          "bytes": 39744
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\__pycache__\\theme.cpython-312.pyc",
+          "bytes": 32800
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\__pycache__\\widgets.cpython-312.pyc",
+          "bytes": 30915
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\__pycache__\\work_tabs.cpython-312.pyc",
+          "bytes": 22112
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\__pycache__\\__init__.cpython-312.pyc",
+          "bytes": 282
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\__pycache__\\app_context.cpython-312.pyc",
+          "bytes": 11837
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\__pycache__\\config.cpython-312.pyc",
+          "bytes": 16307
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\__pycache__\\__init__.cpython-312.pyc",
+          "bytes": 1273
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Bot_Hardshiaf_System\\__pycache__\\brand_config.cpython-312.pyc",
+          "bytes": 17088
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Bot_Hardshiaf_System\\__pycache__\\control_center_store.cpython-312.pyc",
+          "bytes": 29294
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Bot_Hardshiaf_System\\__pycache__\\moderation_engine.cpython-312.pyc",
+          "bytes": 21547
+        }
+      ],
+      "dirs_to_remove": [
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\mind\\__pycache__",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\__pycache__",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\__pycache__",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\__pycache__",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\Bot_Hardshiaf_System\\__pycache__"
+      ]
+    },
+    {
+      "id": "A2_d240_qa_profiles",
+      "category": "A",
+      "description": "Perfiles QA temporales de rendimiento/verificación D2.4.0",
+      "precondition": "",
+      "file_count": 6,
+      "bytes": 544419,
+      "MiB": 0.519,
+      "files": [
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\perf_profile_d240_main\\mind.sqlite3",
+          "bytes": 172032
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\perf_profile_d240_main\\settings.json",
+          "bytes": 2411
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\perf_profile_d240_main\\proyecto_perf\\resultado_perf.txt",
+          "bytes": 20
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\perf_profile_d240_start\\mind.sqlite3",
+          "bytes": 172032
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\perf_profile_d240_start\\settings.json",
+          "bytes": 1316
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\real_d240_home\\mind.sqlite3",
+          "bytes": 196608
+        }
+      ],
+      "dirs_to_remove": [
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\perf_profile_d240_main\\backups",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\perf_profile_d240_main\\cache",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\perf_profile_d240_main\\logs",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\perf_profile_d240_main\\proyecto_perf",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\perf_profile_d240_start\\backups",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\perf_profile_d240_start\\cache",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\perf_profile_d240_start\\logs",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\perf_profile_d240_main",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\perf_profile_d240_start",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\real_d240_home"
+      ]
+    },
+    {
+      "id": "A3_d241_pycache",
+      "category": "A",
+      "description": "__pycache__/*.pyc y .pytest_cache de D2.4.1 y caché pytest de la raíz",
+      "precondition": "",
+      "file_count": 75,
+      "bytes": 3132225,
+      "MiB": 2.987,
+      "files": [
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\mind\\__pycache__\\adaptive.cpython-312.pyc",
+          "bytes": 32526
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\mind\\__pycache__\\adaptive_service.cpython-312.pyc",
+          "bytes": 59789
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\mind\\__pycache__\\db.cpython-312.pyc",
+          "bytes": 18538
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\mind\\__pycache__\\security.cpython-312.pyc",
+          "bytes": 4539
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\mind\\__pycache__\\service.cpython-312.pyc",
+          "bytes": 116924
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\mind\\__pycache__\\__init__.cpython-312.pyc",
+          "bytes": 497
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\__pycache__\\backup.cpython-312.pyc",
+          "bytes": 6883
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\__pycache__\\bot_admin.cpython-312.pyc",
+          "bytes": 17865
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\__pycache__\\bot_control.cpython-312.pyc",
+          "bytes": 28338
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\__pycache__\\brand.cpython-312.pyc",
+          "bytes": 19170
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\__pycache__\\filesystem.cpython-312.pyc",
+          "bytes": 26196
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\__pycache__\\opencode_client.cpython-312.pyc",
+          "bytes": 25447
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\__pycache__\\opencode_detector.cpython-312.pyc",
+          "bytes": 11237
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\__pycache__\\opencode_service.cpython-312.pyc",
+          "bytes": 12021
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\__pycache__\\system_metrics.cpython-312.pyc",
+          "bytes": 3906
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\__pycache__\\terminal.cpython-312.pyc",
+          "bytes": 10862
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\__pycache__\\vps.cpython-312.pyc",
+          "bytes": 11573
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\__pycache__\\__init__.cpython-312.pyc",
+          "bytes": 317
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\bot_center.cpython-312.pyc",
+          "bytes": 41061
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\bot_config.cpython-312.pyc",
+          "bytes": 16243
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\bot_resources.cpython-312.pyc",
+          "bytes": 20304
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\discord_hub.cpython-312.pyc",
+          "bytes": 12418
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\explorer.cpython-312.pyc",
+          "bytes": 54569
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\inicio.cpython-312.pyc",
+          "bytes": 58122
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\logs.cpython-312.pyc",
+          "bytes": 19782
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\mind_home.cpython-312.pyc",
+          "bytes": 79765
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\moderation.cpython-312.pyc",
+          "bytes": 30111
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\opencode.cpython-312.pyc",
+          "bytes": 210778
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\personalization.cpython-312.pyc",
+          "bytes": 39201
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\projects.cpython-312.pyc",
+          "bytes": 14615
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\settings_hub.cpython-312.pyc",
+          "bytes": 41858
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\system.cpython-312.pyc",
+          "bytes": 32776
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\terminals.cpython-312.pyc",
+          "bytes": 24329
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\users.cpython-312.pyc",
+          "bytes": 21739
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\vps.cpython-312.pyc",
+          "bytes": 20267
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\workspace.cpython-312.pyc",
+          "bytes": 10187
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__\\__init__.cpython-312.pyc",
+          "bytes": 275
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\__pycache__\\animations.cpython-312.pyc",
+          "bytes": 4881
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\__pycache__\\diff_dialog.cpython-312.pyc",
+          "bytes": 26099
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\__pycache__\\editor.cpython-312.pyc",
+          "bytes": 21705
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\__pycache__\\icons.cpython-312.pyc",
+          "bytes": 9066
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\__pycache__\\main_window.cpython-312.pyc",
+          "bytes": 73630
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\__pycache__\\neural_view.cpython-312.pyc",
+          "bytes": 27251
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\__pycache__\\onboarding.cpython-312.pyc",
+          "bytes": 39744
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\__pycache__\\theme.cpython-312.pyc",
+          "bytes": 32851
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\__pycache__\\widgets.cpython-312.pyc",
+          "bytes": 30966
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\__pycache__\\work_tabs.cpython-312.pyc",
+          "bytes": 22163
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\__pycache__\\__init__.cpython-312.pyc",
+          "bytes": 282
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\__pycache__\\app_context.cpython-312.pyc",
+          "bytes": 11837
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\__pycache__\\config.cpython-312.pyc",
+          "bytes": 16307
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\__pycache__\\__init__.cpython-312.pyc",
+          "bytes": 1273
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Bot_Hardshiaf_System\\__pycache__\\brand_config.cpython-312.pyc",
+          "bytes": 17088
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Bot_Hardshiaf_System\\__pycache__\\control_center_store.cpython-312.pyc",
+          "bytes": 29294
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Bot_Hardshiaf_System\\__pycache__\\moderation_engine.cpython-312.pyc",
+          "bytes": 21547
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\tests\\__pycache__\\conftest.cpython-312-pytest-9.0.2.pyc",
+          "bytes": 6491
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\tests\\__pycache__\\test_core_d229_regression.cpython-312-pytest-9.0.2.pyc",
+          "bytes": 158700
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\tests\\__pycache__\\test_d230_bot_side.cpython-312-pytest-9.0.2.pyc",
+          "bytes": 115473
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\tests\\__pycache__\\test_d230_core_services.cpython-312-pytest-9.0.2.pyc",
+          "bytes": 142214
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\tests\\__pycache__\\test_d230_opencode_client.cpython-312-pytest-9.0.2.pyc",
+          "bytes": 44173
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\tests\\__pycache__\\test_d231_adaptive_mind.cpython-312-pytest-9.0.2.pyc",
+          "bytes": 141338
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\tests\\__pycache__\\test_d231_neural_and_ui.cpython-312-pytest-9.0.2.pyc",
+          "bytes": 118506
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\tests\\__pycache__\\test_d240_redesign.cpython-312-pytest-9.0.2.pyc",
+          "bytes": 136444
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\tests\\__pycache__\\test_d241_app_functional.cpython-312-pytest-9.0.2.pyc",
+          "bytes": 120337
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\tests\\__pycache__\\test_d241_backup_config.cpython-312-pytest-9.0.2.pyc",
+          "bytes": 54779
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\tests\\__pycache__\\test_d241_discord_audit.cpython-312-pytest-9.0.2.pyc",
+          "bytes": 73975
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\tests\\__pycache__\\test_d241_explorer_terminal.cpython-312-pytest-9.0.2.pyc",
+          "bytes": 110539
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\tests\\__pycache__\\test_d241_mind_resilience.cpython-312-pytest-9.0.2.pyc",
+          "bytes": 70996
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\tests\\__pycache__\\test_d241_opencode_flow.cpython-312-pytest-9.0.2.pyc",
+          "bytes": 113446
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\tests\\__pycache__\\test_d241_stress.cpython-312-pytest-9.0.2.pyc",
+          "bytes": 73710
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\tests\\__pycache__\\test_d241_workspaces.cpython-312-pytest-9.0.2.pyc",
+          "bytes": 76971
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\.pytest_cache\\.gitignore",
+          "bytes": 39
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\.pytest_cache\\CACHEDIR.TAG",
+          "bytes": 191
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\.pytest_cache\\README.md",
+          "bytes": 310
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\.pytest_cache\\v\\cache\\lastfailed",
+          "bytes": 2
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\.pytest_cache\\v\\cache\\nodeids",
+          "bytes": 32579
+        }
+      ],
+      "dirs_to_remove": [
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\mind\\__pycache__",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\pages\\__pycache__",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\core\\__pycache__",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\ui\\__pycache__",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\tests\\__pycache__",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Hardshiaf_AI_Workspace\\hardshiaf_workspace\\__pycache__",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\Bot_Hardshiaf_System\\__pycache__",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\.pytest_cache"
+      ]
+    },
+    {
+      "id": "A4_d241_qa_profiles",
+      "category": "A",
+      "description": "Perfiles QA temporales aislados de D2.4.1 (rendimiento y verificación real/GUI)",
+      "precondition": "",
+      "file_count": 8,
+      "bytes": 721886,
+      "MiB": 0.688,
+      "files": [
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\perf_profile_d241_main\\mind.sqlite3",
+          "bytes": 172032
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\perf_profile_d241_main\\settings.json",
+          "bytes": 4456
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\perf_profile_d241_main\\proyecto_perf\\resultado_perf.txt",
+          "bytes": 20
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\perf_profile_d241_start\\mind.sqlite3",
+          "bytes": 172032
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\perf_profile_d241_start\\settings.json",
+          "bytes": 1642
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\real_d241_home\\mind.sqlite3",
+          "bytes": 196608
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\real_d241_gui_home\\mind.sqlite3",
+          "bytes": 172032
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\real_d241_gui_home\\settings.json",
+          "bytes": 3064
+        }
+      ],
+      "dirs_to_remove": [
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\perf_profile_d241_main\\backups",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\perf_profile_d241_main\\cache",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\perf_profile_d241_main\\logs",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\perf_profile_d241_main\\proyecto_perf",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\perf_profile_d241_start\\backups",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\perf_profile_d241_start\\cache",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\perf_profile_d241_start\\logs",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\real_d241_gui_home\\backups",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\real_d241_gui_home\\cache",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\real_d241_gui_home\\logs",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\perf_profile_d241_main",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\perf_profile_d241_start",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\real_d241_gui_home",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\real_d241_home"
+      ]
+    },
+    {
+      "id": "A5_temp_d241",
+      "category": "A",
+      "description": "Artefactos temporales propios d241_* en %TEMP%\\opencode (copia portable de verificación, logs y volcados)",
+      "precondition": "solo nombres con prefijo d241_; no se toca ningún otro archivo de %TEMP%\\opencode",
+      "file_count": 185,
+      "bytes": 58859334,
+      "MiB": 56.133,
+      "files": [
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_apptest.log",
+          "bytes": 18
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_apptest2.log",
+          "bytes": 4068
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_apptest3.log",
+          "bytes": 206
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_bk_dump.txt",
+          "bytes": 0
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_build.log",
+          "bytes": 20732
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_disc_dump.txt",
+          "bytes": 0
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_disctest1.log",
+          "bytes": 3754
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_disctest2.log",
+          "bytes": 5656
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_disctest3.log",
+          "bytes": 202
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_ex2_dump.txt",
+          "bytes": 4805
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_ex_dump.txt",
+          "bytes": 0
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_extest1.log",
+          "bytes": 8
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_extest2.log",
+          "bytes": 8
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_extest3.log",
+          "bytes": 2000
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_extest4.log",
+          "bytes": 2000
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_extest5.log",
+          "bytes": 1638
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_extest6.log",
+          "bytes": 204
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_mbtest1.log",
+          "bytes": 18
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_mind_dump.txt",
+          "bytes": 0
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_new_all1.log",
+          "bytes": 228
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_new_all_dump.txt",
+          "bytes": 0
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_octest1.log",
+          "bytes": 7462
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_octest2.log",
+          "bytes": 7250
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_octest3.log",
+          "bytes": 204
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_old_bot.log",
+          "bytes": 1108
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_old_main.log",
+          "bytes": 3512
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_old_main1.log",
+          "bytes": 228
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_old_main_dump.txt",
+          "bytes": 0
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_perf.log",
+          "bytes": 3708
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_perf2.log",
+          "bytes": 954
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_perf3.log",
+          "bytes": 3714
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_phase1.log",
+          "bytes": 4524
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_phase1b.log",
+          "bytes": 4590
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\smoke_1.json",
+          "bytes": 1134
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\smoke_2.json",
+          "bytes": 1134
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Hardshiaf.exe",
+          "bytes": 56107092
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\README.md",
+          "bytes": 4331
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\hardshiaf.ico",
+          "bytes": 81277
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\hardshiaf.png",
+          "bytes": 148308
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\hardshiaf_emblem.png",
+          "bytes": 442854
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\hardshiaf_logo.png",
+          "bytes": 386048
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\hardshiaf_wordmark.png",
+          "bytes": 496283
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\logo_original.jpg",
+          "bytes": 199562
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\splash_logo.png",
+          "bytes": 111094
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\activity.svg",
+          "bytes": 346
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\archive.svg",
+          "bytes": 340
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\arrow-left.svg",
+          "bytes": 262
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\arrow-right.svg",
+          "bytes": 261
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\arrow-up-right.svg",
+          "bytes": 260
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\badge-check.svg",
+          "bytes": 416
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\bell.svg",
+          "bytes": 393
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\bot.svg",
+          "bytes": 380
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\box.svg",
+          "bytes": 401
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\brain-circuit.svg",
+          "bytes": 750
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\brain.svg",
+          "bytes": 609
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\chart-line.svg",
+          "bytes": 281
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\chart-no-axes-column.svg",
+          "bytes": 280
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\check-dark.svg",
+          "bytes": 213
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\check.svg",
+          "bytes": 239
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\chevron-down.svg",
+          "bytes": 236
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\chevron-left.svg",
+          "bytes": 238
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\chevron-right.svg",
+          "bytes": 237
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\chevron-up.svg",
+          "bytes": 238
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\circle-alert.svg",
+          "bytes": 332
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\circle-check.svg",
+          "bytes": 278
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\circle-dot.svg",
+          "bytes": 279
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\circle-help.svg",
+          "bytes": 322
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\circle-play.svg",
+          "bytes": 352
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\circle-stop.svg",
+          "bytes": 295
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\clipboard-list.svg",
+          "bytes": 452
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\clock.svg",
+          "bytes": 271
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\cloud.svg",
+          "bytes": 274
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\code.svg",
+          "bytes": 266
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\command.svg",
+          "bytes": 295
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\component.svg",
+          "bytes": 763
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\copy.svg",
+          "bytes": 339
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\cpu.svg",
+          "bytes": 590
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\credit-card.svg",
+          "bytes": 326
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\database.svg",
+          "bytes": 327
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\dot.svg",
+          "bytes": 243
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\download.svg",
+          "bytes": 318
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\external-link.svg",
+          "bytes": 332
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\eye-off.svg",
+          "bytes": 500
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\eye.svg",
+          "bytes": 360
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\file-text.svg",
+          "bytes": 444
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\folder-kanban.svg",
+          "bytes": 416
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\folder-open.svg",
+          "bytes": 401
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\folder-plus.svg",
+          "bytes": 389
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\folder-search.svg",
+          "bytes": 396
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\folder.svg",
+          "bytes": 342
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\gift.svg",
+          "bytes": 426
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\git-branch.svg",
+          "bytes": 313
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\globe.svg",
+          "bytes": 331
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\hard-drive.svg",
+          "bytes": 459
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\history.svg",
+          "bytes": 350
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\house.svg",
+          "bytes": 383
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\image.svg",
+          "bytes": 358
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\inbox.svg",
+          "bytes": 387
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\info.svg",
+          "bytes": 294
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\key-round.svg",
+          "bytes": 453
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\layers.svg",
+          "bytes": 510
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\layout-dashboard.svg",
+          "bytes": 416
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\layout-grid.svg",
+          "bytes": 416
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\library.svg",
+          "bytes": 304
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\LICENSE-lucide.txt",
+          "bytes": 3208
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\list.svg",
+          "bytes": 353
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\loader-circle.svg",
+          "bytes": 251
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\lock.svg",
+          "bytes": 309
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\log-out.svg",
+          "bytes": 317
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\maximize-2.svg",
+          "bytes": 309
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\memory-stick.svg",
+          "bytes": 510
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\menu.svg",
+          "bytes": 279
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\message-circle.svg",
+          "bytes": 347
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\message-square.svg",
+          "bytes": 339
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\minimize-2.svg",
+          "bytes": 311
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\monitor.svg",
+          "bytes": 346
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\more-horizontal.svg",
+          "bytes": 312
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\mouse-pointer-2.svg",
+          "bytes": 330
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\NOTICE.txt",
+          "bytes": 349
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\paintbrush.svg",
+          "bytes": 623
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\palette.svg",
+          "bytes": 571
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\panel-left-close.svg",
+          "bytes": 314
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\panel-right.svg",
+          "bytes": 285
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\panels-top-left.svg",
+          "bytes": 307
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\paperclip.svg",
+          "bytes": 344
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\pencil.svg",
+          "bytes": 377
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\play.svg",
+          "bytes": 306
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\plug.svg",
+          "bytes": 363
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\plus.svg",
+          "bytes": 256
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\power.svg",
+          "bytes": 276
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\receipt-text.svg",
+          "bytes": 732
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\refresh-cw.svg",
+          "bytes": 392
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\role.svg",
+          "bytes": 628
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\rotate-cw.svg",
+          "bytes": 299
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\save.svg",
+          "bytes": 417
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\scroll-text.svg",
+          "bytes": 419
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\search.svg",
+          "bytes": 275
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\send.svg",
+          "bytes": 367
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\server.svg",
+          "bytes": 413
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\settings.svg",
+          "bytes": 586
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\shapes.svg",
+          "bytes": 405
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\shield.svg",
+          "bytes": 386
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\sliders-horizontal.svg",
+          "bytes": 422
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\sparkles.svg",
+          "bytes": 567
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\square-pen.svg",
+          "bytes": 417
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\square-terminal.svg",
+          "bytes": 321
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\square.svg",
+          "bytes": 261
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\sticker.svg",
+          "bytes": 472
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\store.svg",
+          "bytes": 587
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\tag.svg",
+          "bytes": 430
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\terminal.svg",
+          "bytes": 261
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\ticket.svg",
+          "bytes": 396
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\trash-2.svg",
+          "bytes": 389
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\trending-up.svg",
+          "bytes": 271
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\triangle-alert.svg",
+          "bytes": 345
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\type.svg",
+          "bytes": 310
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\undo-2.svg",
+          "bytes": 309
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\upload.svg",
+          "bytes": 318
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\user-round.svg",
+          "bytes": 279
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\users.svg",
+          "bytes": 375
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\wallet.svg",
+          "bytes": 387
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\wand-sparkles.svg",
+          "bytes": 529
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\wifi-off.svg",
+          "bytes": 494
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\wifi.svg",
+          "bytes": 357
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\x.svg",
+          "bytes": 260
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons\\zap.svg",
+          "bytes": 400
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\home_a\\mind.sqlite3",
+          "bytes": 172032
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\home_a\\settings.json",
+          "bytes": 1986
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\home_b\\mind.sqlite3",
+          "bytes": 4096
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\home_b\\mind.sqlite3-shm",
+          "bytes": 32768
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\home_b\\mind.sqlite3-wal",
+          "bytes": 506792
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\home_b\\settings.json",
+          "bytes": 1316
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portverify1.log",
+          "bytes": 5116
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portverify_dump.txt",
+          "bytes": 0
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_real1.log",
+          "bytes": 2250
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_real2.log",
+          "bytes": 2328
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_real3.log",
+          "bytes": 2326
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_realgui1.log",
+          "bytes": 1238
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_stresstest1.log",
+          "bytes": 4042
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_stresstest2.log",
+          "bytes": 3452
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_stresstest3.log",
+          "bytes": 4550
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_stresstest4.log",
+          "bytes": 190
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_wstest.log",
+          "bytes": 4670
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_wstest2.log",
+          "bytes": 12
+        },
+        {
+          "path": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_wstest3.log",
+          "bytes": 204
+        }
+      ],
+      "dirs_to_remove": [
+        "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources\\icons",
+        "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Resources",
+        "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\home_a\\backups",
+        "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\home_a\\cache",
+        "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\home_a\\logs",
+        "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\home_b\\backups",
+        "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\home_b\\cache",
+        "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\home_b\\logs",
+        "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf",
+        "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\home_a",
+        "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\home_b",
+        "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify"
+      ]
+    },
+    {
+      "id": "B1_d240_build_work",
+      "category": "B",
+      "description": "Intermedios PyInstaller D2.4.0 (build_d240/work); se conserva build_d240/Hardshiaf.spec",
+      "precondition": "exe final D2.4.0 en portable_dist coincide con el manifiesto portable protegido y build_d240/Hardshiaf.spec permanece",
+      "file_count": 14,
+      "bytes": 62081463,
+      "MiB": 59.205,
+      "files": [
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\build_d240\\work\\Hardshiaf\\Analysis-00.toc",
+          "bytes": 183128
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\build_d240\\work\\Hardshiaf\\base_library.zip",
+          "bytes": 1333532
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\build_d240\\work\\Hardshiaf\\EXE-00.toc",
+          "bytes": 75374
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\build_d240\\work\\Hardshiaf\\Hardshiaf.pkg",
+          "bytes": 55716922
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\build_d240\\work\\Hardshiaf\\PKG-00.toc",
+          "bytes": 73576
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\build_d240\\work\\Hardshiaf\\PYZ-00.pyz",
+          "bytes": 3809198
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\build_d240\\work\\Hardshiaf\\PYZ-00.toc",
+          "bytes": 69033
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\build_d240\\work\\Hardshiaf\\warn-Hardshiaf.txt",
+          "bytes": 5512
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\build_d240\\work\\Hardshiaf\\xref-Hardshiaf.html",
+          "bytes": 770135
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\build_d240\\work\\Hardshiaf\\localpycs\\pyimod01_archive.pyc",
+          "bytes": 4842
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\build_d240\\work\\Hardshiaf\\localpycs\\pyimod02_importers.pyc",
+          "bytes": 32130
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\build_d240\\work\\Hardshiaf\\localpycs\\pyimod03_ctypes.pyc",
+          "bytes": 6146
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\build_d240\\work\\Hardshiaf\\localpycs\\pyimod04_pywin32.pyc",
+          "bytes": 1630
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\build_d240\\work\\Hardshiaf\\localpycs\\struct.pyc",
+          "bytes": 305
+        }
+      ],
+      "dirs_to_remove": [
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\build_d240\\work\\Hardshiaf\\localpycs",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\build_d240\\work\\Hardshiaf",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\build_d240\\work"
+      ]
+    },
+    {
+      "id": "B2_d240_dist_dup",
+      "category": "B",
+      "description": "Hardshiaf.exe intermedio de D2.4.0 en dist/ (duplicado exacto del exe final protegido en portable_dist)",
+      "precondition": "sha256(dist/Hardshiaf.exe) == sha256(portable_dist/Hardshiaf/Hardshiaf.exe) en el momento de ejecutar",
+      "file_count": 1,
+      "bytes": 56107066,
+      "MiB": 53.508,
+      "files": [
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\dist\\Hardshiaf.exe",
+          "bytes": 56107066,
+          "sha256": "b6f0d6985c8489ce8d89cdf2d4ce83927c16b36ee30f40bc481521351c9b9949"
+        }
+      ],
+      "dirs_to_remove": []
+    },
+    {
+      "id": "B3_d241_build_work",
+      "category": "B",
+      "description": "Intermedios PyInstaller D2.4.1 (build_d241/work); se conserva build_d241/Hardshiaf.spec",
+      "precondition": "distribución portable D2.4.1 + ZIP + manifiesto verificados y build_d241/Hardshiaf.spec permanece",
+      "file_count": 14,
+      "bytes": 62082022,
+      "MiB": 59.206,
+      "files": [
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\build_d241\\work\\Hardshiaf\\Analysis-00.toc",
+          "bytes": 183128
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\build_d241\\work\\Hardshiaf\\base_library.zip",
+          "bytes": 1333532
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\build_d241\\work\\Hardshiaf\\EXE-00.toc",
+          "bytes": 75374
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\build_d241\\work\\Hardshiaf\\Hardshiaf.pkg",
+          "bytes": 55716948
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\build_d241\\work\\Hardshiaf\\PKG-00.toc",
+          "bytes": 73576
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\build_d241\\work\\Hardshiaf\\PYZ-00.pyz",
+          "bytes": 3809731
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\build_d241\\work\\Hardshiaf\\PYZ-00.toc",
+          "bytes": 69033
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\build_d241\\work\\Hardshiaf\\warn-Hardshiaf.txt",
+          "bytes": 5512
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\build_d241\\work\\Hardshiaf\\xref-Hardshiaf.html",
+          "bytes": 770135
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\build_d241\\work\\Hardshiaf\\localpycs\\pyimod01_archive.pyc",
+          "bytes": 4842
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\build_d241\\work\\Hardshiaf\\localpycs\\pyimod02_importers.pyc",
+          "bytes": 32130
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\build_d241\\work\\Hardshiaf\\localpycs\\pyimod03_ctypes.pyc",
+          "bytes": 6146
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\build_d241\\work\\Hardshiaf\\localpycs\\pyimod04_pywin32.pyc",
+          "bytes": 1630
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\build_d241\\work\\Hardshiaf\\localpycs\\struct.pyc",
+          "bytes": 305
+        }
+      ],
+      "dirs_to_remove": [
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\build_d241\\work\\Hardshiaf\\localpycs",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\build_d241\\work\\Hardshiaf",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\build_d241\\work"
+      ]
+    },
+    {
+      "id": "B4_d241_dist_dup",
+      "category": "B",
+      "description": "Hardshiaf.exe intermedio de D2.4.1 en dist/ (duplicado exacto del exe final en portable_dist)",
+      "precondition": "sha256(dist/Hardshiaf.exe) == sha256(portable_dist/Hardshiaf/Hardshiaf.exe) en el momento de ejecutar",
+      "file_count": 1,
+      "bytes": 56107092,
+      "MiB": 53.508,
+      "files": [
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\dist\\Hardshiaf.exe",
+          "bytes": 56107092,
+          "sha256": "d6a061a663c0db77182f1c023fedeca681cd9d5c983b0e2885e120b01c07e842"
+        }
+      ],
+      "dirs_to_remove": []
+    },
+    {
+      "id": "B5_d240_gui_captures",
+      "category": "B",
+      "description": "Capturas GUI crudas D2.4.0 (162 PNG/JSON); evidencia curada idéntica permanece en D2_4_0_EVIDENCE y GIST_PUBLICATION y es regenerable con gui_e2e_capture_d240.py",
+      "precondition": "al menos 67 PNG curados tienen hash idéntico en D2_4_0_EVIDENCE y D2_4_0_GIST_PUBLICATION; script de captura conservado",
+      "file_count": 168,
+      "bytes": 15088605,
+      "MiB": 14.39,
+      "files": [
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi100\\1366x768_dpi100_01_inicio.png",
+          "bytes": 96255
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi100\\1366x768_dpi100_02_workspace_empty.png",
+          "bytes": 53651
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi100\\1366x768_dpi100_03_workspace_conversation.png",
+          "bytes": 64129
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi100\\1366x768_dpi100_04_workspace_multitabs.png",
+          "bytes": 68432
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi100\\1366x768_dpi100_05_project_picker.png",
+          "bytes": 27080
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi100\\1366x768_dpi100_06_conversation_picker.png",
+          "bytes": 18835
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi100\\1366x768_dpi100_07_explorer.png",
+          "bytes": 73667
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi100\\1366x768_dpi100_08_terminals.png",
+          "bytes": 60360
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi100\\1366x768_dpi100_09_projects.png",
+          "bytes": 67493
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi100\\1366x768_dpi100_10_discord_resumen.png",
+          "bytes": 66867
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi100\\1366x768_dpi100_11_discord_moderacion.png",
+          "bytes": 68158
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi100\\1366x768_dpi100_12b_discord_tickets.png",
+          "bytes": 50932
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi100\\1366x768_dpi100_12c_discord_sorteos.png",
+          "bytes": 49926
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi100\\1366x768_dpi100_12_discord_comunidad_usuarios.png",
+          "bytes": 65742
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi100\\1366x768_dpi100_13_discord_actividad.png",
+          "bytes": 64069
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi100\\1366x768_dpi100_14_discord_operaciones.png",
+          "bytes": 95007
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi100\\1366x768_dpi100_15b_discord_pagos.png",
+          "bytes": 64828
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi100\\1366x768_dpi100_15_discord_personalizacion.png",
+          "bytes": 85372
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi100\\1366x768_dpi100_16_mind.png",
+          "bytes": 105089
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi100\\1366x768_dpi100_17_ajustes_apariencia.png",
+          "bytes": 55958
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi100\\1366x768_dpi100_18_ajustes_sistema.png",
+          "bytes": 70087
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi100\\1366x768_dpi100_19_ajustes_conexiones.png",
+          "bytes": 62774
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi100\\1366x768_dpi100_20_ajustes_vps.png",
+          "bytes": 101991
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi100\\1366x768_dpi100_21_ajustes_backups.png",
+          "bytes": 52721
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi100\\1366x768_dpi100_22_ajustes_preferencias.png",
+          "bytes": 65633
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi100\\1366x768_dpi100_23_ajustes_diagnostico.png",
+          "bytes": 87675
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi100\\1366x768_dpi100_24_toast.png",
+          "bytes": 99345
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi100\\captures_1366x768_dpi100.json",
+          "bytes": 7078
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi125\\1366x768_dpi125_01_inicio.png",
+          "bytes": 140136
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi125\\1366x768_dpi125_02_workspace_empty.png",
+          "bytes": 82829
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi125\\1366x768_dpi125_03_workspace_conversation.png",
+          "bytes": 97357
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi125\\1366x768_dpi125_04_workspace_multitabs.png",
+          "bytes": 111624
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi125\\1366x768_dpi125_05_project_picker.png",
+          "bytes": 46337
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi125\\1366x768_dpi125_06_conversation_picker.png",
+          "bytes": 30127
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi125\\1366x768_dpi125_07_explorer.png",
+          "bytes": 114023
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi125\\1366x768_dpi125_08_terminals.png",
+          "bytes": 93665
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi125\\1366x768_dpi125_09_projects.png",
+          "bytes": 108531
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi125\\1366x768_dpi125_10_discord_resumen.png",
+          "bytes": 110000
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi125\\1366x768_dpi125_11_discord_moderacion.png",
+          "bytes": 105109
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi125\\1366x768_dpi125_12b_discord_tickets.png",
+          "bytes": 78466
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi125\\1366x768_dpi125_12c_discord_sorteos.png",
+          "bytes": 78668
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi125\\1366x768_dpi125_12_discord_comunidad_usuarios.png",
+          "bytes": 102643
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi125\\1366x768_dpi125_13_discord_actividad.png",
+          "bytes": 101650
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi125\\1366x768_dpi125_14_discord_operaciones.png",
+          "bytes": 156568
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi125\\1366x768_dpi125_15b_discord_pagos.png",
+          "bytes": 95841
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi125\\1366x768_dpi125_15_discord_personalizacion.png",
+          "bytes": 136847
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi125\\1366x768_dpi125_16_mind.png",
+          "bytes": 164039
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi125\\1366x768_dpi125_17_ajustes_apariencia.png",
+          "bytes": 82741
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi125\\1366x768_dpi125_18_ajustes_sistema.png",
+          "bytes": 104489
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi125\\1366x768_dpi125_19_ajustes_conexiones.png",
+          "bytes": 97665
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi125\\1366x768_dpi125_20_ajustes_vps.png",
+          "bytes": 152375
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi125\\1366x768_dpi125_21_ajustes_backups.png",
+          "bytes": 76897
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi125\\1366x768_dpi125_22_ajustes_preferencias.png",
+          "bytes": 103337
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi125\\1366x768_dpi125_23_ajustes_diagnostico.png",
+          "bytes": 129674
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi125\\1366x768_dpi125_24_toast.png",
+          "bytes": 145953
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi125\\captures_1366x768_dpi125.json",
+          "bytes": 7109
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1600x900_dpi100\\1600x900_dpi100_01_inicio.png",
+          "bytes": 108265
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1600x900_dpi100\\1600x900_dpi100_02_workspace_empty.png",
+          "bytes": 55470
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1600x900_dpi100\\1600x900_dpi100_03_workspace_conversation.png",
+          "bytes": 65424
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1600x900_dpi100\\1600x900_dpi100_04_workspace_multitabs.png",
+          "bytes": 75415
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1600x900_dpi100\\1600x900_dpi100_05_project_picker.png",
+          "bytes": 27583
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1600x900_dpi100\\1600x900_dpi100_06_conversation_picker.png",
+          "bytes": 18835
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1600x900_dpi100\\1600x900_dpi100_07_explorer.png",
+          "bytes": 76606
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1600x900_dpi100\\1600x900_dpi100_08_terminals.png",
+          "bytes": 63718
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1600x900_dpi100\\1600x900_dpi100_09_projects.png",
+          "bytes": 74469
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1600x900_dpi100\\1600x900_dpi100_10_discord_resumen.png",
+          "bytes": 74366
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1600x900_dpi100\\1600x900_dpi100_11_discord_moderacion.png",
+          "bytes": 70689
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1600x900_dpi100\\1600x900_dpi100_12b_discord_tickets.png",
+          "bytes": 53533
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1600x900_dpi100\\1600x900_dpi100_12c_discord_sorteos.png",
+          "bytes": 52117
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1600x900_dpi100\\1600x900_dpi100_12_discord_comunidad_usuarios.png",
+          "bytes": 67892
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1600x900_dpi100\\1600x900_dpi100_13_discord_actividad.png",
+          "bytes": 66112
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1600x900_dpi100\\1600x900_dpi100_14_discord_operaciones.png",
+          "bytes": 107455
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1600x900_dpi100\\1600x900_dpi100_15b_discord_pagos.png",
+          "bytes": 73676
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1600x900_dpi100\\1600x900_dpi100_15_discord_personalizacion.png",
+          "bytes": 93234
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1600x900_dpi100\\1600x900_dpi100_16_mind.png",
+          "bytes": 114230
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1600x900_dpi100\\1600x900_dpi100_17_ajustes_apariencia.png",
+          "bytes": 58158
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1600x900_dpi100\\1600x900_dpi100_18_ajustes_sistema.png",
+          "bytes": 73092
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1600x900_dpi100\\1600x900_dpi100_19_ajustes_conexiones.png",
+          "bytes": 66176
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1600x900_dpi100\\1600x900_dpi100_20_ajustes_vps.png",
+          "bytes": 105839
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1600x900_dpi100\\1600x900_dpi100_21_ajustes_backups.png",
+          "bytes": 54792
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1600x900_dpi100\\1600x900_dpi100_22_ajustes_preferencias.png",
+          "bytes": 66943
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1600x900_dpi100\\1600x900_dpi100_23_ajustes_diagnostico.png",
+          "bytes": 92402
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1600x900_dpi100\\1600x900_dpi100_24_toast.png",
+          "bytes": 112480
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1600x900_dpi100\\captures_1600x900_dpi100.json",
+          "bytes": 7078
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi125\\1920x1080eq_dpi125_01_inicio.png",
+          "bytes": 154821
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi125\\1920x1080eq_dpi125_02_workspace_empty.png",
+          "bytes": 85550
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi125\\1920x1080eq_dpi125_03_workspace_conversation.png",
+          "bytes": 98651
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi125\\1920x1080eq_dpi125_04_workspace_multitabs.png",
+          "bytes": 117553
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi125\\1920x1080eq_dpi125_05_project_picker.png",
+          "bytes": 45969
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi125\\1920x1080eq_dpi125_06_conversation_picker.png",
+          "bytes": 30121
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi125\\1920x1080eq_dpi125_07_explorer.png",
+          "bytes": 116545
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi125\\1920x1080eq_dpi125_08_terminals.png",
+          "bytes": 98624
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi125\\1920x1080eq_dpi125_09_projects.png",
+          "bytes": 114830
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi125\\1920x1080eq_dpi125_10_discord_resumen.png",
+          "bytes": 117517
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi125\\1920x1080eq_dpi125_11_discord_moderacion.png",
+          "bytes": 107125
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi125\\1920x1080eq_dpi125_12b_discord_tickets.png",
+          "bytes": 81694
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi125\\1920x1080eq_dpi125_12c_discord_sorteos.png",
+          "bytes": 81461
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi125\\1920x1080eq_dpi125_12_discord_comunidad_usuarios.png",
+          "bytes": 104535
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi125\\1920x1080eq_dpi125_13_discord_actividad.png",
+          "bytes": 104111
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi125\\1920x1080eq_dpi125_14_discord_operaciones.png",
+          "bytes": 168221
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi125\\1920x1080eq_dpi125_15b_discord_pagos.png",
+          "bytes": 103655
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi125\\1920x1080eq_dpi125_15_discord_personalizacion.png",
+          "bytes": 143885
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi125\\1920x1080eq_dpi125_16_mind.png",
+          "bytes": 178217
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi125\\1920x1080eq_dpi125_17_ajustes_apariencia.png",
+          "bytes": 84501
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi125\\1920x1080eq_dpi125_18_ajustes_sistema.png",
+          "bytes": 107092
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi125\\1920x1080eq_dpi125_19_ajustes_conexiones.png",
+          "bytes": 100726
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi125\\1920x1080eq_dpi125_20_ajustes_vps.png",
+          "bytes": 158949
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi125\\1920x1080eq_dpi125_21_ajustes_backups.png",
+          "bytes": 79002
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi125\\1920x1080eq_dpi125_22_ajustes_preferencias.png",
+          "bytes": 104284
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi125\\1920x1080eq_dpi125_23_ajustes_diagnostico.png",
+          "bytes": 135672
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi125\\1920x1080eq_dpi125_24_toast.png",
+          "bytes": 161536
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi125\\captures_1920x1080eq_dpi125.json",
+          "bytes": 7216
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi150\\1920x1080eq_dpi150_01_inicio.png",
+          "bytes": 153375
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi150\\1920x1080eq_dpi150_02_workspace_empty.png",
+          "bytes": 100213
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi150\\1920x1080eq_dpi150_03_workspace_conversation.png",
+          "bytes": 112016
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi150\\1920x1080eq_dpi150_04_workspace_multitabs.png",
+          "bytes": 126900
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi150\\1920x1080eq_dpi150_05_project_picker.png",
+          "bytes": 54471
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi150\\1920x1080eq_dpi150_06_conversation_picker.png",
+          "bytes": 36181
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi150\\1920x1080eq_dpi150_07_explorer.png",
+          "bytes": 131265
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi150\\1920x1080eq_dpi150_08_terminals.png",
+          "bytes": 111819
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi150\\1920x1080eq_dpi150_09_projects.png",
+          "bytes": 125735
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi150\\1920x1080eq_dpi150_10_discord_resumen.png",
+          "bytes": 121382
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi150\\1920x1080eq_dpi150_11_discord_moderacion.png",
+          "bytes": 123484
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi150\\1920x1080eq_dpi150_12b_discord_tickets.png",
+          "bytes": 92837
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi150\\1920x1080eq_dpi150_12c_discord_sorteos.png",
+          "bytes": 92581
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi150\\1920x1080eq_dpi150_12_discord_comunidad_usuarios.png",
+          "bytes": 122300
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi150\\1920x1080eq_dpi150_13_discord_actividad.png",
+          "bytes": 120075
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi150\\1920x1080eq_dpi150_14_discord_operaciones.png",
+          "bytes": 169417
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi150\\1920x1080eq_dpi150_15b_discord_pagos.png",
+          "bytes": 110032
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi150\\1920x1080eq_dpi150_15_discord_personalizacion.png",
+          "bytes": 159872
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi150\\1920x1080eq_dpi150_16_mind.png",
+          "bytes": 173543
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi150\\1920x1080eq_dpi150_17_ajustes_apariencia.png",
+          "bytes": 100230
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi150\\1920x1080eq_dpi150_18_ajustes_sistema.png",
+          "bytes": 122256
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi150\\1920x1080eq_dpi150_19_ajustes_conexiones.png",
+          "bytes": 116007
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi150\\1920x1080eq_dpi150_20_ajustes_vps.png",
+          "bytes": 175557
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi150\\1920x1080eq_dpi150_21_ajustes_backups.png",
+          "bytes": 91635
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi150\\1920x1080eq_dpi150_22_ajustes_preferencias.png",
+          "bytes": 121489
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi150\\1920x1080eq_dpi150_23_ajustes_diagnostico.png",
+          "bytes": 147131
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi150\\1920x1080eq_dpi150_24_toast.png",
+          "bytes": 158456
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi150\\captures_1920x1080eq_dpi150.json",
+          "bytes": 7189
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080_dpi100\\1920x1080_dpi100_01_inicio.png",
+          "bytes": 122098
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080_dpi100\\1920x1080_dpi100_02_workspace_empty.png",
+          "bytes": 58313
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080_dpi100\\1920x1080_dpi100_03_workspace_conversation.png",
+          "bytes": 67987
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080_dpi100\\1920x1080_dpi100_04_workspace_multitabs.png",
+          "bytes": 89827
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080_dpi100\\1920x1080_dpi100_05_project_picker.png",
+          "bytes": 27319
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080_dpi100\\1920x1080_dpi100_06_conversation_picker.png",
+          "bytes": 18991
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080_dpi100\\1920x1080_dpi100_07_explorer.png",
+          "bytes": 79040
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080_dpi100\\1920x1080_dpi100_08_terminals.png",
+          "bytes": 67048
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080_dpi100\\1920x1080_dpi100_09_projects.png",
+          "bytes": 77384
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080_dpi100\\1920x1080_dpi100_10_discord_resumen.png",
+          "bytes": 86267
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080_dpi100\\1920x1080_dpi100_11_discord_moderacion.png",
+          "bytes": 83189
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080_dpi100\\1920x1080_dpi100_12b_discord_tickets.png",
+          "bytes": 57979
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080_dpi100\\1920x1080_dpi100_12c_discord_sorteos.png",
+          "bytes": 56653
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080_dpi100\\1920x1080_dpi100_12_discord_comunidad_usuarios.png",
+          "bytes": 71795
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080_dpi100\\1920x1080_dpi100_13_discord_actividad.png",
+          "bytes": 71270
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080_dpi100\\1920x1080_dpi100_14_discord_operaciones.png",
+          "bytes": 123765
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080_dpi100\\1920x1080_dpi100_15b_discord_pagos.png",
+          "bytes": 86818
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080_dpi100\\1920x1080_dpi100_15_discord_personalizacion.png",
+          "bytes": 102724
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080_dpi100\\1920x1080_dpi100_16_mind.png",
+          "bytes": 117417
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080_dpi100\\1920x1080_dpi100_17_ajustes_apariencia.png",
+          "bytes": 61341
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080_dpi100\\1920x1080_dpi100_18_ajustes_sistema.png",
+          "bytes": 75764
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080_dpi100\\1920x1080_dpi100_19_ajustes_conexiones.png",
+          "bytes": 69828
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080_dpi100\\1920x1080_dpi100_20_ajustes_vps.png",
+          "bytes": 108167
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080_dpi100\\1920x1080_dpi100_21_ajustes_backups.png",
+          "bytes": 58022
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080_dpi100\\1920x1080_dpi100_22_ajustes_preferencias.png",
+          "bytes": 70385
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080_dpi100\\1920x1080_dpi100_23_ajustes_diagnostico.png",
+          "bytes": 93196
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080_dpi100\\1920x1080_dpi100_24_toast.png",
+          "bytes": 129445
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080_dpi100\\captures_1920x1080_dpi100.json",
+          "bytes": 7159
+        }
+      ],
+      "dirs_to_remove": [
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi100",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1366x768_dpi125",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1600x900_dpi100",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080_dpi100",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi125",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures\\1920x1080eq_dpi150",
+        "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\D2_4_0_VALIDATION\\gui_captures"
+      ]
+    }
+  ],
+  "total_files": 526,
+  "total_bytes": 316262218,
+  "total_MiB": 301.611
+}

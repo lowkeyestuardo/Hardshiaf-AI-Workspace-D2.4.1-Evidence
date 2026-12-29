@@ -1,0 +1,187 @@
+{
+  "phase": "D2.4.1 post-cleanup verification",
+  "started_utc": "2026-12-29T22:05:17.509532+00:00",
+  "checks": {
+    "d240_protected_intact": true,
+    "d240_manifest_234_ok": true,
+    "d240_portable_intact": true,
+    "d240_shortcut_intact": true,
+    "externals_ok_except_known_profile": true,
+    "d241_portable_hashes_ok": true,
+    "d241_dist_removed": true,
+    "portable_exe_runs_and_opencode_real_ok": true,
+    "portable_gui_smoke_and_persistence_ok": true,
+    "venv_dependencies_ok": true,
+    "source_imports_ok": true,
+    "real_profile_untouched_by_postcheck": true
+  },
+  "d240_protected": {
+    "checked": 796,
+    "expected": 796,
+    "bytes": 654445510,
+    "bad": []
+  },
+  "d240_manifest": {
+    "rows": 234,
+    "bad": []
+  },
+  "d240_portable": {
+    "files": 131,
+    "bytes": 58024715,
+    "tree_sha256": "819733ee5eb94501ae05c0bfb89a7ac66c93ad4796125173bdd15e970871ea6b",
+    "exe_sha256": "b6f0d6985c8489ce8d89cdf2d4ce83927c16b36ee30f40bc481521351c9b9949",
+    "zip_sha256": "234b7233920f1f1af83af8b3a3b3816e60fac570fd0fdf560b30a905a1ddeb31",
+    "shortcut_sha256": "66538afe24c5be037f303edc0c85a13689773e723c31475e11cd68f7ef11c678",
+    "manifest_entry": null
+  },
+  "externals": {
+    "bad": [
+      "profile:mind.sqlite3",
+      "profile:settings.json"
+    ],
+    "details": {
+      "production_env": {
+        "ok": true,
+        "bytes": 1577
+      },
+      "profile:mind.pre_d231_backup.sqlite3": {
+        "ok": true,
+        "bytes": 126976
+      },
+      "profile:mind.sqlite3": {
+        "ok": false,
+        "bytes": 172032
+      },
+      "profile:settings.json": {
+        "ok": false,
+        "bytes": 3471
+      },
+      "opencode:opencode.json": {
+        "ok": true,
+        "bytes": 767
+      },
+      "opencode:service.json": {
+        "ok": true,
+        "bytes": 141
+      },
+      "tree:D2_3_1_DEVELOPMENT": {
+        "ok": true,
+        "files": 8223,
+        "bytes": 966502440
+      },
+      "tree:D2_3_0_DEVELOPMENT": {
+        "ok": true,
+        "files": 8347,
+        "bytes": 942290784
+      },
+      "tree:D2_2_9_GIST_PUBLICATION": {
+        "ok": true,
+        "files": 168,
+        "bytes": 5697859
+      },
+      "tree:D2_2_8_GIST_PUBLICATION": {
+        "ok": true,
+        "files": 172,
+        "bytes": 9277862
+      },
+      "tree:Bot Hardshiaf System": {
+        "ok": true,
+        "files": 16,
+        "bytes": 341501
+      },
+      "backup:D2_3_1_full_backup_before_D2_4_0.zip": {
+        "ok": true,
+        "bytes": 500470545
+      }
+    }
+  },
+  "known_profile_deviation": [
+    "profile:mind.sqlite3",
+    "profile:settings.json"
+  ],
+  "d241_portable": {
+    "files": 131,
+    "manifest_file_count": 131,
+    "bad": [],
+    "exe_sha256": "d6a061a663c0db77182f1c023fedeca681cd9d5c983b0e2885e120b01c07e842",
+    "exe_expected": "d6a061a663c0db77182f1c023fedeca681cd9d5c983b0e2885e120b01c07e842",
+    "zip_sha256": "dc56469714926e31a3928580710c33add3c6c4667918add485b34e8170445335",
+    "zip_expected": "dc56469714926e31a3928580710c33add3c6c4667918add485b34e8170445335",
+    "top_level": [
+      "Hardshiaf.exe",
+      "README.md",
+      "Resources"
+    ]
+  },
+  "real_profile_before": {
+    "mind.pre_d231_backup.sqlite3": {
+      "bytes": 126976,
+      "sha256": "cae48c5a2d2166b76513476616ab12dd4caed8497a9736c28673058835be4667"
+    },
+    "mind.sqlite3": {
+      "bytes": 172032,
+      "sha256": "bc802c6da538b2ee3f6f259937cbba60272a24dbee5c0b4372c46b5e514a58bf"
+    },
+    "settings.json": {
+      "bytes": 3471,
+      "sha256": "eebfa568c630f97a66128a727a6e938903e38e5c01d18cc3766ebaaf1fae8846"
+    }
+  },
+  "portable_diagnose": {
+    "rc": 0,
+    "app": "HARDSHIAF",
+    "build": "D2.4.0",
+    "frozen": true,
+    "app_home": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\post_cleanup\\portable_qa_home",
+    "workspace_root": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\portable_dist\\Hardshiaf",
+    "opencode": {
+      "installed": true,
+      "version": "opencode v2.6.2",
+      "service_url": "http://127.0.0.1:28894",
+      "api_ok": true,
+      "api_error": ""
+    },
+    "mind": {
+      "knowledge_total": 3,
+      "knowledge_verified": 3,
+      "proposals_pending": 0,
+      "skills_total": 0,
+      "projects_known": 0
+    },
+    "stderr_tail": ""
+  },
+  "portable_smoke": {
+    "rc1": 0,
+    "ok1": true,
+    "build1": "D2.4.0",
+    "page1": "mind_home",
+    "nav1": 5,
+    "pages1": 22,
+    "rc2": 0,
+    "ok2": true,
+    "page2": "mind_home",
+    "settings_created": true,
+    "mind_db_created": true
+  },
+  "venv_dependencies": {
+    "python": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_0_DEVELOPMENT\\.venv\\Scripts\\python.exe",
+    "imports_rc": 0,
+    "versions": "6.12.1 7.1.3 6.22.3 9.0.2",
+    "pip_check_rc": 0,
+    "pip_check_out": "No broken requirements found."
+  },
+  "source_import": {
+    "rc": 0,
+    "out": "D2.4.0 0.4.0",
+    "err": ""
+  },
+  "real_profile_changed_during_postcheck": [],
+  "workspace_after_postcheck": {
+    "files": 51327,
+    "bytes": 4648122131,
+    "MiB": 4432.79,
+    "GB": 4.3289
+  },
+  "finished_utc": "2026-12-29T22:06:04.113175+00:00",
+  "ok": true
+}
