@@ -1,0 +1,205 @@
+{
+  "started_utc": "2026-12-29T21:41:08.641773+00:00",
+  "source": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\portable_dist\\Hardshiaf",
+  "copy_location": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf",
+  "steps": {
+    "copy": {
+      "files": 131,
+      "bytes": 58024899,
+      "top_level": [
+        "Hardshiaf.exe",
+        "README.md",
+        "Resources"
+      ]
+    },
+    "static_scan": {
+      "allowed_top_level": true,
+      "top_level": [
+        "Hardshiaf.exe",
+        "README.md",
+        "Resources"
+      ],
+      "text_files_scanned": 123,
+      "dev_path_hits": [],
+      "secret_pattern_hits": [],
+      "opencode_password_or_basic_token_leaks": [],
+      "env_files_found": [],
+      "db_or_pyc_or_log_files_found": [],
+      "manifest_matches": true,
+      "readme_ok": true,
+      "ok": true
+    },
+    "diagnose": {
+      "returncode": 0,
+      "app": "HARDSHIAF",
+      "build": "D2.4.0",
+      "version": "0.4.0",
+      "frozen": true,
+      "app_home": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\home_a",
+      "workspace_root": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf",
+      "opencode": {
+        "installed": true,
+        "version": "opencode v2.6.2",
+        "service_url": "http://127.0.0.1:28894",
+        "api_ok": true,
+        "api_error": ""
+      },
+      "opencode_api_info": {
+        "version": "2.6.2",
+        "pid": 4480,
+        "hostname": "KernelOS-PC",
+        "urls": [
+          "http://127.0.0.1:28894",
+          "[URL no local omitida]"
+        ]
+      },
+      "bot": {
+        "bot_dir": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Bot",
+        "exists": false,
+        "env_configured": false,
+        "gateway": {
+          "online": false,
+          "connected": false,
+          "reason": "no_state"
+        },
+        "catalog": {
+          "command_count": 0,
+          "cog_count": 0,
+          "listeners": 0
+        }
+      },
+      "mind": {
+        "knowledge_total": 3,
+        "knowledge_verified": 3,
+        "proposals_pending": 0,
+        "skills_total": 0,
+        "projects_known": 0
+      },
+      "stderr_tail": "",
+      "ok": true
+    },
+    "smoke_1": {
+      "returncode": 0,
+      "smoke": {
+        "ok": true,
+        "app": "HARDSHIAF",
+        "build": "D2.4.0",
+        "version": "0.4.0",
+        "stage_status": "HARDSHIAF D2.4.0 — COMPLETE PRODUCT REDESIGN — PREMIUM DESKTOP EXPERIENCE — SIMPLIFIED NAVIGATION — TABBED WORKSPACES — OPENCODE WORKFLOW — UNIFIED DISCORD CONTROL CENTER — ADAPTIVE MIND — PORTABLE DISTRIBUTION. PRODUCTION CHANGES NOT AUTHORIZED.",
+        "window_title": "HARDSHIAF — Your Personal Command Center",
+        "display_name": "HARDSHIAF",
+        "current_page": "bot_dashboard",
+        "pages_loaded": [
+          "appearance",
+          "backups",
+          "bot_config",
+          "bot_dashboard",
+          "connections",
+          "dashboard",
+          "explorer",
+          "giveaways",
+          "knowledge",
+          "logs",
+          "mind_home",
+          "moderation",
+          "opencode",
+          "payments",
+          "personalization",
+          "projects",
+          "settings",
+          "skills",
+          "terminals",
+          "tickets",
+          "users",
+          "vps"
+        ],
+        "nav_items": 5,
+        "size": [
+          1440,
+          900
+        ],
+        "frozen": true,
+        "executable": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\opencode\\d241_portable_verify\\Hardshiaf\\Hardshiaf.exe",
+        "screen": "24G50F"
+      },
+      "ok": true
+    },
+    "smoke_restore": {
+      "returncode": 0,
+      "current_page": "bot_dashboard",
+      "pages_loaded": [
+        "appearance",
+        "backups",
+        "bot_config",
+        "bot_dashboard",
+        "connections",
+        "dashboard",
+        "explorer",
+        "giveaways",
+        "knowledge",
+        "logs",
+        "mind_home",
+        "moderation",
+        "opencode",
+        "payments",
+        "personalization",
+        "projects",
+        "settings",
+        "skills",
+        "terminals",
+        "tickets",
+        "users",
+        "vps"
+      ],
+      "settings_exist": true,
+      "ok": true
+    },
+    "shortcut_props": {
+      "props": {
+        "wd": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\portable_dist\\Hardshiaf",
+        "args": "",
+        "target": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\portable_dist\\Hardshiaf\\Hardshiaf.exe",
+        "icon": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\portable_dist\\Hardshiaf\\Hardshiaf.exe,0",
+        "desc": "HARDSHIAF D2.4.1 - Workspace personal",
+        "exists": true
+      },
+      "expected_target": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\portable_dist\\Hardshiaf\\Hardshiaf.exe",
+      "ok": true
+    },
+    "shortcut_open": {
+      "ok": true,
+      "method": "launch_shortcut_target_with_qa_env",
+      "shortcut_props_verified": true,
+      "windows": [
+        {
+          "Id": 19288,
+          "MainWindowTitle": "HARDSHIAF",
+          "MainWindowHandle": 8586034
+        }
+      ],
+      "processes_running_before_close": 2,
+      "qa_home_created": true,
+      "qa_mind_db_created": true,
+      "qa_settings": true
+    },
+    "copy_tree_unchanged": {
+      "changed_files": [],
+      "ok": true
+    },
+    "real_profile_unchanged": {
+      "files_checked": 3,
+      "changed": [],
+      "ok": true,
+      "mind_sha256_before": "bc802c6da538b2ee3f6f259937cbba60272a24dbee5c0b4372c46b5e514a58bf",
+      "mind_sha256_after": "bc802c6da538b2ee3f6f259937cbba60272a24dbee5c0b4372c46b5e514a58bf"
+    },
+    "d240_shortcut_unchanged": {
+      "path": "C:\\Users\\Administrator\\Desktop\\HARDSHIAF.lnk",
+      "sha256_before": "66538afe24c5be037f303edc0c85a13689773e723c31475e11cd68f7ef11c678",
+      "sha256_after": "66538afe24c5be037f303edc0c85a13689773e723c31475e11cd68f7ef11c678",
+      "ok": true
+    }
+  },
+  "ok": true,
+  "finished_utc": "2026-12-29T21:41:24.280466+00:00"
+}

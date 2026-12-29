@@ -1,0 +1,120 @@
+{
+  "started_at": "2026-12-29T21:27:06.188175+00:00",
+  "checks": {
+    "isolated_home": true,
+    "real_detection_and_auth": true,
+    "real_sessions_prepared": true,
+    "gui_loads_real_session_a": true,
+    "gui_loads_real_session_b": true,
+    "tab_switch_context_isolation_a": true,
+    "tab_switch_context_isolation_b": true,
+    "tab_context_model_persisted": true,
+    "gui_permission_reject": true,
+    "gui_permission_approve_once": true,
+    "restart_tabs_restored": true,
+    "restart_active_session_recovered": true,
+    "restart_second_tab_recovered_isolated": true,
+    "config_unchanged": true,
+    "service_still_reachable": true
+  },
+  "errors": [],
+  "config_sha256_before": {
+    "opencode.json": "661130f76f3a5bd33ce17d0a4e6125c36b46f55a0ebd8a3bee6160f84b25e328",
+    "service.json": "0d8398b3e5b4b8073e226e09019dd64361a7bba639ebd2bc0af5f71502cf126a"
+  },
+  "isolated_home": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\real_d241_gui_home",
+  "detection": {
+    "installed": true,
+    "version": "opencode v2.6.2",
+    "service_url": "http://127.0.0.1:28894",
+    "diagnosis": "OpenCode opencode v2.6.2 detectado; servicio local accesible en http://127.0.0.1:28894.",
+    "client_connected": true
+  },
+  "info": {
+    "version": "2.6.2",
+    "pid": 4480
+  },
+  "model": {
+    "id": "deepseek-v4.1-flash-free",
+    "providerID": "opencode"
+  },
+  "session_a": "ses_d3c4cddceffeQ3It49u0fR005v",
+  "session_b": "ses_d3c4cddc8ffe2axlHRV2ace8nI",
+  "setup_turns": {
+    "a": {
+      "status": "completed",
+      "user_id": "msg_2c3b3224500117n9ZToAPkQjZh",
+      "detail": "",
+      "messages": 2
+    },
+    "b": {
+      "status": "completed",
+      "user_id": "msg_2c3b32a54001msOHe25xWDv8o3",
+      "detail": "",
+      "messages": 2
+    }
+  },
+  "tab_a_load": {
+    "tab": "work-35d5c404",
+    "ok": true,
+    "text": " Responde únicamente con el texto GUI_TAB_A_D241, sin usar herramientas ni tocar archivos. GUI_TAB_A_D241 succeeded",
+    "chat_visible": true
+  },
+  "tab_b_load": {
+    "tab": "work-f814f4c3",
+    "ok": true,
+    "text": " Responde únicamente con el texto GUI_TAB_B_D241, sin usar herramientas ni tocar archivos. GUI_TAB_B_D241 succeeded"
+  },
+  "tab_models": {
+    "a": "ses_d3c4cddceffeQ3It49u0fR005v",
+    "b": "ses_d3c4cddc8ffe2axlHRV2ace8nI"
+  },
+  "gui_permissions_real": [
+    {
+      "decision": "reject",
+      "resource": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\real_task_project_d241\\gui_permiso_rechazo_d241.env",
+      "request_id": "per_2c3b33838001EIMRL3zqSf0qBJ",
+      "card_shown": true,
+      "replied_and_removed": true
+    },
+    {
+      "decision": "once",
+      "resource": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\real_task_project_d241\\gui_permiso_aprobado_d241.env",
+      "request_id": "per_2c3b33877001IkcLLz9i2x2UZw",
+      "card_shown": true,
+      "replied_and_removed": true
+    }
+  ],
+  "restart": {
+    "tabs": [
+      "home",
+      "work-35d5c404",
+      "work-f814f4c3"
+    ],
+    "active": "work-35d5c404",
+    "tab_a_session": "ses_d3c4cddceffeQ3It49u0fR005v",
+    "tab_b_session": "ses_d3c4cddc8ffe2axlHRV2ace8nI",
+    "active_text": " Responde únicamente con el texto GUI_TAB_A_D241, sin usar herramientas ni tocar archivos. GUI_TAB_A_D241 succeeded",
+    "b_text": " Responde únicamente con el texto GUI_TAB_B_D241, sin usar herramientas ni tocar archivos. GUI_TAB_B_D241 succeeded"
+  },
+  "temp_sessions_cleanup": [
+    {
+      "label": "a",
+      "id": "ses_d3c4cddceffeQ3It49u0fR005v",
+      "deleted": true
+    },
+    {
+      "label": "b",
+      "id": "ses_d3c4cddc8ffe2axlHRV2ace8nI",
+      "deleted": true
+    }
+  ],
+  "service_still_reachable": true,
+  "config_sha256_after": {
+    "opencode.json": "661130f76f3a5bd33ce17d0a4e6125c36b46f55a0ebd8a3bee6160f84b25e328",
+    "service.json": "0d8398b3e5b4b8073e226e09019dd64361a7bba639ebd2bc0af5f71502cf126a"
+  },
+  "config_unchanged": true,
+  "finished_at": "2026-12-29T21:27:13.632012+00:00",
+  "password_leaked_in_report": false
+}

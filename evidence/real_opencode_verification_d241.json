@@ -1,0 +1,451 @@
+{
+  "started_at": "2026-12-29T21:26:00.203968+00:00",
+  "checks": {
+    "auth_enforced": true,
+    "auth_with_credentials_ok": true,
+    "read_only_api": true,
+    "session_create": true,
+    "model_select": true,
+    "permissions_reject_ok": true,
+    "permissions_approve_ok": true,
+    "first_turn_completed": true,
+    "progress_observed": true,
+    "real_reply": true,
+    "real_tools_used": true,
+    "streaming_observed": true,
+    "session_diff_call": true,
+    "real_file_created": true,
+    "session_continue": true,
+    "session_continue_ok_text": true,
+    "preference_turn_completed": true,
+    "interrupt_http_ok": true,
+    "interrupt_stopped_turn": true,
+    "interrupt_observed_non_normal_finish": true,
+    "mind_extracts_from_real_session": true,
+    "mind_verified_only_with_evidence": true,
+    "mind_detects_preference": true,
+    "mind_preference_not_imposed": true,
+    "mind_saved_verified_knowledge": true,
+    "mind_preference_confirmed": true,
+    "mind_dedupe_no_duplicates": true,
+    "mind_retrieves_by_project": true,
+    "mind_preference_injected_in_context": true,
+    "session_recovery_fresh_client": true,
+    "config_unchanged": true,
+    "service_still_reachable": true
+  },
+  "errors": [],
+  "config_sha256_before": {
+    "opencode.json": "661130f76f3a5bd33ce17d0a4e6125c36b46f55a0ebd8a3bee6160f84b25e328",
+    "service.json": "0d8398b3e5b4b8073e226e09019dd64361a7bba639ebd2bc0af5f71502cf126a"
+  },
+  "detection": {
+    "installed": true,
+    "version": "opencode v2.6.2",
+    "exe": "C:\\Users\\Administrator\\AppData\\Roaming\\rune-opencode\\cli\\2.6.2-x64-e13750bea662\\opencode-cli.exe",
+    "service_url": "http://127.0.0.1:28894",
+    "service_running": null,
+    "diagnosis": "OpenCode opencode v2.6.2 detectado; servicio local accesible en http://127.0.0.1:28894.",
+    "password_present": true
+  },
+  "auth_without_credentials": {
+    "rejected": true,
+    "status": 401,
+    "error": "Autenticación requerida por el servidor OpenCode (401)"
+  },
+  "auth_with_credentials_ok": true,
+  "info": {
+    "version": "2.6.2",
+    "pid": 4480
+  },
+  "models_count": 29,
+  "model_providers": [
+    "google",
+    "opencode"
+  ],
+  "sessions_count_before": 25,
+  "projects_count": 56,
+  "agents_count": 7,
+  "skills_count": 3,
+  "global_permission_requests": 0,
+  "chosen_model": {
+    "id": "deepseek-v4.1-flash-free",
+    "providerID": "opencode",
+    "name": "DeepSeek V4.1 Flash 1214 Free"
+  },
+  "session_id": "ses_d3c4ddf8fffeucYnVmjqDZ8VcB",
+  "session_created": true,
+  "session_model_after_set": {
+    "id": "deepseek-v4.1-flash-free",
+    "providerID": "opencode",
+    "variant": "default"
+  },
+  "permissions_real_api": [
+    {
+      "decision": "reject",
+      "resource": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\real_task_project_d241\\permiso_rechazado_d241.env",
+      "request_id": "per_2c3b2207d001zyAhrfFgBIyPB9",
+      "created": true,
+      "listed_before_reply": true,
+      "removed_after_reply": true,
+      "reply_http_ok": true
+    },
+    {
+      "decision": "once",
+      "resource": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\real_task_project_d241\\permiso_aprobado_d241.env",
+      "request_id": "per_2c3b22084001SxaYdaQyo3CgwR",
+      "created": true,
+      "listed_before_reply": true,
+      "removed_after_reply": true,
+      "reply_http_ok": true
+    }
+  ],
+  "first_prompt_user_id": "msg_2c3b2208c001ksZH25WxCXiPb4",
+  "first_turn": {
+    "status": "completed",
+    "detail": "",
+    "elapsed": 3.1,
+    "progress_updates_observed": 4,
+    "tool_states_observed": [
+      "write:completed"
+    ],
+    "permissions_handled": [],
+    "views": [
+      {
+        "type": "assistant",
+        "finish": "tool-calls",
+        "error": null,
+        "text": "",
+        "model": "opencode",
+        "tools": [
+          {
+            "name": "write",
+            "status": "completed",
+            "input_keys": [
+              "content",
+              "path"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "assistant",
+        "finish": "stop",
+        "error": null,
+        "text": "LISTO",
+        "model": "opencode",
+        "tools": []
+      },
+      {
+        "type": "idle",
+        "finish": "idle",
+        "error": null,
+        "text": "succeeded",
+        "model": null,
+        "tools": []
+      }
+    ]
+  },
+  "first_reply_text": "LISTO",
+  "first_reply_ok": true,
+  "first_tools_used": [
+    "write"
+  ],
+  "permissions_seen": 0,
+  "first_assistant_message_id": "msg_2c3b2209e001vtoSn95y0Lbjb3",
+  "diff_after_first_turn": [],
+  "diff_nonempty": false,
+  "diff_has_target_file": false,
+  "target_file_exists_after_turn": true,
+  "target_file_content_after_turn": "HOLA_D241",
+  "target_file_content_ok": true,
+  "second_turn": {
+    "status": "completed",
+    "detail": "",
+    "elapsed": 1.1,
+    "progress_updates_observed": 2,
+    "tool_states_observed": [],
+    "permissions_handled": [],
+    "views": [
+      {
+        "type": "assistant",
+        "finish": "stop",
+        "error": null,
+        "text": "CONTINUACION_D241_OK",
+        "model": "opencode",
+        "tools": []
+      },
+      {
+        "type": "idle",
+        "finish": "idle",
+        "error": null,
+        "text": "succeeded",
+        "model": null,
+        "tools": []
+      }
+    ]
+  },
+  "second_reply_text": "CONTINUACION_D241_OK",
+  "third_turn": {
+    "status": "completed",
+    "detail": "",
+    "elapsed": 2.1,
+    "progress_updates_observed": 2,
+    "permissions_handled": [],
+    "views": [
+      {
+        "type": "assistant",
+        "finish": "stop",
+        "error": null,
+        "text": "OK",
+        "model": "opencode",
+        "tools": []
+      },
+      {
+        "type": "idle",
+        "finish": "idle",
+        "error": null,
+        "text": "succeeded",
+        "model": null,
+        "tools": []
+      }
+    ]
+  },
+  "third_reply_text": "OK",
+  "interrupt_real": {
+    "session_id": "ses_d3c4dc343ffex7A4aaYFU3FXEJ",
+    "interrupt_http_ok": true,
+    "prompt_user_id": "msg_2c3b23cc9001DjjFttUenomDER",
+    "pre_interrupt_done": false,
+    "pre_interrupt_views": [
+      {
+        "type": "assistant",
+        "finish": null,
+        "error": null,
+        "text": "",
+        "model": "opencode",
+        "tools": [
+          {
+            "name": "shell",
+            "status": "running",
+            "input_keys": [
+              "command",
+              "timeout"
+            ]
+          }
+        ]
+      }
+    ],
+    "interrupt_response": {
+      "interrupted": true
+    },
+    "stopped": true,
+    "post_interrupt_elapsed_s": 1.0,
+    "post_interrupt_views": [
+      {
+        "type": "assistant",
+        "finish": "error",
+        "error": "Step interrupted",
+        "text": "",
+        "model": "opencode",
+        "tools": [
+          {
+            "name": "shell",
+            "status": "error",
+            "input_keys": [
+              "command",
+              "timeout"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "idle",
+        "finish": "idle",
+        "error": null,
+        "text": "interrupted",
+        "model": null,
+        "tools": []
+      }
+    ],
+    "last_assistant_finish": "error",
+    "last_assistant_error": "Step interrupted"
+  },
+  "adaptive_first_pass": {
+    "examined_messages": 7,
+    "candidates": 2,
+    "pending": 2,
+    "observations_noted": 0,
+    "created": [
+      {
+        "id": "lrn_2caff60c5ac2",
+        "kind": "verified_solution",
+        "status": "pending",
+        "is_inference": false,
+        "title": "Tarea verificada: Usa la herramienta de escritura de archivos (write, no shell) para crear salu…",
+        "validation": "Archivo verificado en disco: saludo_d241.txt (9 bytes, contenido coincide)"
+      },
+      {
+        "id": "lrn_83d9e1a18b84",
+        "kind": "recurring_preference",
+        "status": "pending",
+        "is_inference": false,
+        "title": "Preferencia: Recuerda que prefiero que siempre valides con pruebas reales antes…",
+        "validation": ""
+      }
+    ]
+  },
+  "adaptive_classification": {
+    "verified_solutions": 1,
+    "apparent_or_attempted": 0,
+    "verified_has_disk_validation": true
+  },
+  "adaptive_preferences_first_pass": [
+    {
+      "id": "prf_63663a5572b7",
+      "title": "Preferencia: Recuerda que prefiero que siempre valides con pruebas reales antes…",
+      "status": "proposed",
+      "evidence_count": 1,
+      "is_inference": false
+    }
+  ],
+  "adaptive_preference_candidates": [
+    {
+      "id": "lrn_83d9e1a18b84",
+      "title": "Preferencia: Recuerda que prefiero que siempre valides con pruebas reales antes…",
+      "status": "pending",
+      "is_inference": false,
+      "requires_approval": true
+    }
+  ],
+  "adaptive_saved": {
+    "learning_status": "saved",
+    "knowledge_id": "kn_1a8b0d8a69",
+    "verification_status": "verified",
+    "title": "Tarea verificada: Usa la herramienta de escritura de archivos (write, no shell) para crear salu…"
+  },
+  "adaptive_preference_saved": {
+    "learning_status": "saved",
+    "preference_status": "confirmed",
+    "scope": "project",
+    "title": "Preferencia: Recuerda que prefiero que siempre valides con pruebas reales antes…"
+  },
+  "adaptive_second_pass": {
+    "created": 0,
+    "merged": 2,
+    "duplicates": 2,
+    "rows_before": 2,
+    "rows_after": 2
+  },
+  "adaptive_context": {
+    "knowledge_ids": [
+      "kn_1a8b0d8a69",
+      "kn_seed_publish_d229",
+      "kn_30045c4909"
+    ],
+    "preferences": [
+      "Preferencia: Recuerda que prefiero que siempre valides con pruebas reales antes…"
+    ],
+    "items": [
+      {
+        "type": "knowledge",
+        "title": "Tarea verificada: Usa la herramienta de escritura de archivos (write, no shell) para crear salu…"
+      },
+      {
+        "type": "knowledge",
+        "title": "Procedimiento: publicar y verificar evidencia sin secretos"
+      },
+      {
+        "type": "knowledge",
+        "title": "Preferencia: Recuerda que prefiero que siempre valides con pruebas reales antes…"
+      }
+    ]
+  },
+  "adaptive_search": {
+    "knowledge": 1,
+    "learnings": 1,
+    "projects": []
+  },
+  "mind_metrics": {
+    "by_kind": {
+      "recurring_preference": 1,
+      "verified_solution": 1
+    },
+    "by_status": {
+      "saved": 2
+    },
+    "preferences_by_status": {
+      "confirmed": 1
+    },
+    "pending": 0,
+    "verified_solutions": 1,
+    "apparent_solutions": 0,
+    "attempts": 0,
+    "observations": 0,
+    "preferences_confirmed": 1,
+    "preferences_proposed": 0,
+    "procedures": 0,
+    "drafts": 0
+  },
+  "mind_neural_state": {
+    "state": "Recuperando memoria",
+    "active": true,
+    "detail": "Buscando: saludo_d241",
+    "remaining": 0.8990001678466797,
+    "counts": {
+      "pending": 0,
+      "learnings": 2,
+      "preferences": 1,
+      "proposals": 0,
+      "knowledge": 5,
+      "projects": 1,
+      "skills": 0
+    }
+  },
+  "diff_revert_real": {
+    "diff_after_all_turns": [],
+    "diff_nonempty": false,
+    "revert_message_id": "msg_2c3b2209e001vtoSn95y0Lbjb3",
+    "stage_revert_ok": true,
+    "stage_revert_result": {
+      "files": [],
+      "messageID": "msg_2c3b2209e001vtoSn95y0Lbjb3"
+    },
+    "target_file_exists_after_stage": true,
+    "diff_after_stage": [],
+    "clear_revert_ok": true,
+    "target_file_exists_after_clear": true,
+    "target_file_content_after_clear": "HOLA_D241",
+    "ui_diff_dialog_available": true,
+    "honest_limit_note": "El diff depende de que OpenCode lo exponga para la sesión/proyecto; si devuelve [], la UI lo muestra vacío. La reversión solo se aplica tras confirmación en DiffReviewDialog y se limpia al cancelar."
+  },
+  "session_recovery_fresh_client": {
+    "messages": 12,
+    "has_first_prompt": true,
+    "has_reply_listo": true,
+    "has_continue": true
+  },
+  "config_sha256_after": {
+    "opencode.json": "661130f76f3a5bd33ce17d0a4e6125c36b46f55a0ebd8a3bee6160f84b25e328",
+    "service.json": "0d8398b3e5b4b8073e226e09019dd64361a7bba639ebd2bc0af5f71502cf126a"
+  },
+  "config_unchanged": true,
+  "service_still_reachable": true,
+  "sessions_count_after": 27,
+  "temp_sessions_cleanup": [
+    {
+      "label": "main",
+      "id": "ses_d3c4ddf8fffeucYnVmjqDZ8VcB",
+      "deleted": true
+    },
+    {
+      "label": "interrupt",
+      "id": "ses_d3c4dc343ffex7A4aaYFU3FXEJ",
+      "deleted": true
+    }
+  ],
+  "sessions_count_final": 25,
+  "finished_at": "2026-12-29T21:26:14.451502+00:00",
+  "elapsed_total_s": 13.9,
+  "password_leaked_in_report": false
+}

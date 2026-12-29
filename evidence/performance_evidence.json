@@ -1,0 +1,512 @@
+{
+  "kind": "d241_performance_evidence",
+  "measured_at": "2026-12-29T21:21:10+00:00",
+  "method": "Medición real en este equipo con psutil (tiempo de CPU del proceso y RSS/working set) y perf_counter. Perfiles QA aislados en D2_4_1_VALIDATION; el perfil real solo se huella antes/después. CPU del proceso = % de un núcleo lógico (100 % = 1 núcleo completo); CPU del sistema = proceso / núcleos lógicos.",
+  "environment": {
+    "platform": "Windows-10-10.0.19045-SP0",
+    "python": "3.12.9",
+    "pyside6": "6.12.1",
+    "qt": "6.12.1",
+    "processor": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+    "logical_cores": 12,
+    "physical_cores": 6,
+    "ram_total_gb": 15.86,
+    "power_plan_note": "No se modificó el plan de energía del equipo."
+  },
+  "neural_design": {
+    "anim_timer_interval_ms": 42,
+    "theoretical_max_fps": 23.8,
+    "poll_timer_interval_ms": 220,
+    "max_pulses": 16,
+    "node_count": 48,
+    "pauses_when_hidden_or_animations_off": true
+  },
+  "real_profile_before": {
+    "exists": true,
+    "files": 3,
+    "bytes": 302479,
+    "digest": "17fb1f57e2b4545e4b92e2c538f3eaad8e27ea4e01ab0504ed1e40985b5c26da",
+    "key_files": {
+      "mind.sqlite3": "bc802c6da538b2ee3f6f259937cbba60272a24dbee5c0b4372c46b5e514a58bf",
+      "settings.json": "eebfa568c630f97a66128a727a6e938903e38e5c01d18cc3766ebaaf1fae8846"
+    }
+  },
+  "startup": {
+    "runs": [
+      {
+        "label": "primer_arranque_perfil_nuevo",
+        "ok": true,
+        "subprocess_wall_ms": 1487.6,
+        "returncode": 0,
+        "data": {
+          "profile": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\perf_profile_d241_start",
+          "python_import_ms": 256.5,
+          "window_construct_ms": 860.4,
+          "time_to_show_ms": 1170.9,
+          "time_to_first_frame_ms": 1329.7,
+          "first_frame_grab_ms": 10.0,
+          "frame_size": [
+            1600,
+            900
+          ],
+          "loaded_initial_page": "dashboard",
+          "screen_size": [
+            1920,
+            1080
+          ],
+          "dpr": 1.0
+        },
+        "stderr_tail": ""
+      },
+      {
+        "label": "arranque_en_caliente_1",
+        "ok": true,
+        "subprocess_wall_ms": 1336.1,
+        "returncode": 0,
+        "data": {
+          "profile": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\perf_profile_d241_start",
+          "python_import_ms": 247.7,
+          "window_construct_ms": 785.0,
+          "time_to_show_ms": 1063.3,
+          "time_to_first_frame_ms": 1210.1,
+          "first_frame_grab_ms": 8.9,
+          "frame_size": [
+            1600,
+            900
+          ],
+          "loaded_initial_page": "dashboard",
+          "screen_size": [
+            1920,
+            1080
+          ],
+          "dpr": 1.0
+        },
+        "stderr_tail": ""
+      },
+      {
+        "label": "arranque_en_caliente_2",
+        "ok": true,
+        "subprocess_wall_ms": 1469.1,
+        "returncode": 0,
+        "data": {
+          "profile": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\perf_profile_d241_start",
+          "python_import_ms": 250.2,
+          "window_construct_ms": 820.7,
+          "time_to_show_ms": 1102.8,
+          "time_to_first_frame_ms": 1315.6,
+          "first_frame_grab_ms": 13.3,
+          "frame_size": [
+            1600,
+            900
+          ],
+          "loaded_initial_page": "dashboard",
+          "screen_size": [
+            1920,
+            1080
+          ],
+          "dpr": 1.0
+        },
+        "stderr_tail": ""
+      },
+      {
+        "label": "arranque_en_caliente_3",
+        "ok": true,
+        "subprocess_wall_ms": 1411.6,
+        "returncode": 0,
+        "data": {
+          "profile": "C:\\Users\\Administrator\\Desktop\\Hardshiaf Workspace\\D2_4_1_DEVELOPMENT\\D2_4_1_VALIDATION\\perf_profile_d241_start",
+          "python_import_ms": 268.8,
+          "window_construct_ms": 807.1,
+          "time_to_show_ms": 1117.4,
+          "time_to_first_frame_ms": 1265.9,
+          "first_frame_grab_ms": 9.6,
+          "frame_size": [
+            1600,
+            900
+          ],
+          "loaded_initial_page": "dashboard",
+          "screen_size": [
+            1920,
+            1080
+          ],
+          "dpr": 1.0
+        },
+        "stderr_tail": ""
+      }
+    ],
+    "cold_time_to_first_frame_ms": 1329.7,
+    "warm_median_time_to_first_frame_ms": 1265.9,
+    "warm_median_time_to_show_ms": 1102.8,
+    "note": "Incluye importar Python/PySide6, crear QApplication, aplicar tema, abrir Mind SQLite (con semilla si es nuevo), construir MainWindow y pintar el primer fotograma. No incluye el tiempo de arranque del bootloader de un .exe empaquetado (se mide aparte si existe dist)."
+  },
+  "results": {
+    "idle_dashboard_animations_on": {
+      "window_s": 8.0,
+      "cpu_time_s": 0.0156,
+      "cpu_process_pct": 0.2,
+      "cpu_system_pct": 0.016,
+      "rss_start_mb": 126.6,
+      "rss_end_mb": 127.1,
+      "rss_private_mb": 74.2
+    },
+    "idle_dashboard_animations_off": {
+      "window_s": 8.0,
+      "cpu_time_s": 0.0312,
+      "cpu_process_pct": 0.39,
+      "cpu_system_pct": 0.033,
+      "rss_start_mb": 127.2,
+      "rss_end_mb": 127.7,
+      "rss_private_mb": 74.7
+    },
+    "neural_when_off": {
+      "animating": false,
+      "polling": false
+    },
+    "navigation_first_pass": {
+      "pages": 22,
+      "total_ms": 5443.7,
+      "median_ms": 201.5,
+      "max_page": {
+        "page": "opencode",
+        "ms": 634.0,
+        "loaded": true
+      },
+      "per_page": [
+        {
+          "page": "dashboard",
+          "ms": 108.6,
+          "loaded": true
+        },
+        {
+          "page": "opencode",
+          "ms": 634.0,
+          "loaded": true
+        },
+        {
+          "page": "explorer",
+          "ms": 191.4,
+          "loaded": true
+        },
+        {
+          "page": "terminals",
+          "ms": 66.1,
+          "loaded": true
+        },
+        {
+          "page": "projects",
+          "ms": 85.3,
+          "loaded": true
+        },
+        {
+          "page": "bot_dashboard",
+          "ms": 390.7,
+          "loaded": true
+        },
+        {
+          "page": "moderation",
+          "ms": 230.9,
+          "loaded": true
+        },
+        {
+          "page": "users",
+          "ms": 210.4,
+          "loaded": true
+        },
+        {
+          "page": "logs",
+          "ms": 157.2,
+          "loaded": true
+        },
+        {
+          "page": "tickets",
+          "ms": 219.8,
+          "loaded": true
+        },
+        {
+          "page": "giveaways",
+          "ms": 325.0,
+          "loaded": true
+        },
+        {
+          "page": "payments",
+          "ms": 452.2,
+          "loaded": true
+        },
+        {
+          "page": "personalization",
+          "ms": 444.5,
+          "loaded": true
+        },
+        {
+          "page": "bot_config",
+          "ms": 504.1,
+          "loaded": true
+        },
+        {
+          "page": "mind_home",
+          "ms": 246.8,
+          "loaded": true
+        },
+        {
+          "page": "knowledge",
+          "ms": 121.2,
+          "loaded": true
+        },
+        {
+          "page": "skills",
+          "ms": 156.5,
+          "loaded": true
+        },
+        {
+          "page": "connections",
+          "ms": 402.7,
+          "loaded": true
+        },
+        {
+          "page": "vps",
+          "ms": 138.9,
+          "loaded": true
+        },
+        {
+          "page": "appearance",
+          "ms": 85.8,
+          "loaded": true
+        },
+        {
+          "page": "settings",
+          "ms": 79.0,
+          "loaded": true
+        },
+        {
+          "page": "backups",
+          "ms": 192.6,
+          "loaded": true
+        }
+      ]
+    },
+    "navigation_warm_pass": {
+      "pages": 22,
+      "total_ms": 4076.9,
+      "median_ms": 161.0,
+      "max_page": {
+        "page": "personalization",
+        "ms": 341.3
+      },
+      "per_page": [
+        {
+          "page": "dashboard",
+          "ms": 324.0
+        },
+        {
+          "page": "opencode",
+          "ms": 242.0
+        },
+        {
+          "page": "explorer",
+          "ms": 111.3
+        },
+        {
+          "page": "terminals",
+          "ms": 99.3
+        },
+        {
+          "page": "projects",
+          "ms": 100.7
+        },
+        {
+          "page": "bot_dashboard",
+          "ms": 114.0
+        },
+        {
+          "page": "moderation",
+          "ms": 127.1
+        },
+        {
+          "page": "users",
+          "ms": 186.2
+        },
+        {
+          "page": "logs",
+          "ms": 139.8
+        },
+        {
+          "page": "tickets",
+          "ms": 204.9
+        },
+        {
+          "page": "giveaways",
+          "ms": 301.8
+        },
+        {
+          "page": "payments",
+          "ms": 283.3
+        },
+        {
+          "page": "personalization",
+          "ms": 341.3
+        },
+        {
+          "page": "bot_config",
+          "ms": 218.7
+        },
+        {
+          "page": "mind_home",
+          "ms": 272.9
+        },
+        {
+          "page": "knowledge",
+          "ms": 117.5
+        },
+        {
+          "page": "skills",
+          "ms": 182.2
+        },
+        {
+          "page": "connections",
+          "ms": 279.2
+        },
+        {
+          "page": "vps",
+          "ms": 128.4
+        },
+        {
+          "page": "appearance",
+          "ms": 118.2
+        },
+        {
+          "page": "settings",
+          "ms": 62.7
+        },
+        {
+          "page": "backups",
+          "ms": 121.4
+        }
+      ]
+    },
+    "mind_queries": {
+      "list_learnings_limit200": {
+        "n": 25,
+        "median_ms": 0.07,
+        "max_ms": 0.287,
+        "min_ms": 0.067
+      },
+      "pending_learnings": {
+        "n": 25,
+        "median_ms": 0.079,
+        "max_ms": 0.169,
+        "min_ms": 0.074
+      },
+      "list_preferences": {
+        "n": 25,
+        "median_ms": 0.024,
+        "max_ms": 0.039,
+        "min_ms": 0.023
+      },
+      "adaptive_metrics": {
+        "n": 25,
+        "median_ms": 0.03,
+        "max_ms": 0.044,
+        "min_ms": 0.029
+      },
+      "confirmed_preferences(project)": {
+        "n": 25,
+        "median_ms": 0.01,
+        "max_ms": 0.017,
+        "min_ms": 0.01
+      },
+      "build_context": {
+        "n": 25,
+        "median_ms": 0.198,
+        "max_ms": 0.298,
+        "min_ms": 0.193
+      },
+      "search_mind": {
+        "n": 25,
+        "median_ms": 0.357,
+        "max_ms": 0.77,
+        "min_ms": 0.327
+      }
+    },
+    "neural": {
+      "idle": {
+        "state": "Inactivo",
+        "animating": false,
+        "polling": true,
+        "pulses": 0
+      },
+      "trigger_created": [
+        [
+          "attempted_solution",
+          "pending"
+        ]
+      ],
+      "active_before": {
+        "state": "Guardando conocimiento",
+        "animating": true,
+        "pulses": 0,
+        "timer_active": true
+      },
+      "active_window": {
+        "window_s": 1.8,
+        "cpu_time_s": 0.0625,
+        "cpu_process_pct": 3.47,
+        "cpu_system_pct": 0.289,
+        "rss_start_mb": 205.9,
+        "rss_end_mb": 206.6,
+        "rss_private_mb": 152.4
+      },
+      "active_after": {
+        "state": "Guardando conocimiento",
+        "animating": true,
+        "pulses": 7,
+        "timer_active": true
+      },
+      "after_activity_ends": {
+        "state": "Inactivo",
+        "animating": false,
+        "pulses": 0,
+        "timer_active": false
+      },
+      "hidden_on_other_page": {
+        "state": "Inactivo",
+        "animating": false,
+        "polling": false,
+        "timer_active": false,
+        "poll_timer_active": false
+      }
+    },
+    "memory": {
+      "rss_mb": 208.2,
+      "private_mb": 154.0,
+      "peak_wset_mb": 208.2,
+      "rss_start_mb": 126.6,
+      "threads": 14,
+      "mind_db_bytes": 4096,
+      "mind_db_wal_bytes": 766352
+    },
+    "display": {
+      "screen": [
+        1920,
+        1080
+      ],
+      "dpr": 1.0,
+      "window": [
+        1600,
+        900
+      ]
+    },
+    "window_construct_and_show_ms_inprocess": 2117.3
+  },
+  "real_profile_after": {
+    "exists": true,
+    "files": 3,
+    "bytes": 302479,
+    "digest": "17fb1f57e2b4545e4b92e2c538f3eaad8e27ea4e01ab0504ed1e40985b5c26da",
+    "key_files": {
+      "mind.sqlite3": "bc802c6da538b2ee3f6f259937cbba60272a24dbee5c0b4372c46b5e514a58bf",
+      "settings.json": "eebfa568c630f97a66128a727a6e938903e38e5c01d18cc3766ebaaf1fae8846"
+    }
+  },
+  "real_profile_unchanged": true,
+  "finished_at": "2026-12-29T21:21:52+00:00"
+}
